@@ -1,0 +1,1001 @@
+claim,evidence,label
+El servidor DB-50 sufrió intentos de fuerza bruta.,"El log de WKS-60 registra 712 intentos fallidos de login desde 189.246.171.144 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Se instaló un keylogger en el equipo de root96.,Hay una detección genérica de PUP sin confirmar funciones de espionaje.,NOT_ENOUGH_INFO
+Se confirma defacement en el portal PROXY-22.,La evidencia no determina si el cambio fue legítimo o un defacement.,NOT_ENOUGH_INFO
+La conexión de svc_sql79 fue interceptada por un ataque man-in-the-middle.,El IDS detecta envenenamiento ARP desde 77.247.68.45 y certificados TLS inválidos presentados a mlopez85.,SUPPORTS
+La vulnerabilidad CVE-2024-22532 afecta a PROXY-28.,"El componente vulnerable no está habilitado, por lo que CVE-2018-20074 no es explotable aquí.",REFUTES
+El sistema es vulnerable a CVE-2020-16951.,El inventario muestra que SRV-74 ejecuta la build vulnerable a CVE-2025-13222 sin el parche aplicado.,SUPPORTS
+El servidor APP-22 sufrió intentos de fuerza bruta.,"El log de WKS-54 registra 4441 intentos fallidos de login desde 200.34.228.53 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Se registró un DDoS volumétrico contra FW-01.,Se confirma una botnet Qakbot generando peticiones masivas contra SRV-62.,SUPPORTS
+Se detectó una campaña de phishing dirigida a jperez5.,Se correlacionaron varios eventos de seguridad asociados a DC-79.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en DB-55.,El log muestra que auditor55 explotó CVE-2022-22931 y obtuvo una shell con privilegios SYSTEM en WKS-79.,SUPPORTS
+Se detectó una campaña de phishing dirigida a mlopez7.,"El correo suplanta al banco, contiene un enlace acortado a 121.123.137.144 y auditor15 ingresó sus credenciales a las 2025-06-28 00:50.",SUPPORTS
+El correo recibido por root36 es un intento de phishing.,El SOC abrió un ticket para investigar la actividad en SRV-44 a las 2025-05-12 10:35.,REFUTES
+El servicio sufrió un ataque DDoS.,El SOC abrió un ticket para investigar la actividad en APP-03 a las 2025-11-20 13:39.,SUPPORTS
+Se detectó una campaña de phishing dirigida a auditor47.,La alerta menciona un enlace externo sin determinar si es malicioso.,NOT_ENOUGH_INFO
+El sistema es vulnerable a CVE-2019-39078.,"Se listó CVE-2020-32507 en un reporte, pero no se verificó la versión instalada en FW-69.",NOT_ENOUGH_INFO
+El archivo detectado corresponde a ransomware.,El EDR reporta Conti ejecutando cifrado de 8235 archivos y eliminación de shadow copies.,SUPPORTS
+El host PROXY-87 fue objeto de reconocimiento de red.,"Se vieron varias conexiones a DC-11, pero el log no indica cuántos puertos ni el origen.",NOT_ENOUGH_INFO
+La caída de WEB-90 se debió a un ataque DDoS.,Se confirma una botnet Qakbot generando peticiones masivas contra DB-30.,SUPPORTS
+El servidor FW-32 sufrió intentos de fuerza bruta.,El equipo de respuesta escaló el caso de mlopez96 para análisis adicional.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra WKS-96.,El equipo de respuesta escaló el caso de root61 para análisis adicional.,SUPPORTS
+Se confirma una infección de ransomware en el equipo DB-03.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en FW-60 a las 2025-06-03 09:38.,SUPPORTS
+La página principal de FW-22 fue alterada por un atacante.,Se confirma explotación de CVE-2018-34544 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+El incidente en DB-93 fue causado por ransomware.,El log de PROXY-83 contiene entradas asociadas a 67.182.42.138 aún sin concluir.,SUPPORTS
+Se detectó actividad de botnet en DC-51.,La alerta sugiere posible beaconing sin confirmar el patrón ni la familia.,NOT_ENOUGH_INFO
+La vulnerabilidad CVE-2019-26189 afecta a SRV-88.,La prueba de concepto de CVE-2020-14396 se ejecutó con éxito contra el puerto 1433 de WEB-73.,SUPPORTS
+Se confirma defacement en el portal FW-89.,Se observaron eventos relacionados con d25f794334 pendientes de clasificación.,SUPPORTS
+Se detectó un ataque MitM en la red de APP-58.,El IDS detecta envenenamiento ARP desde 112.248.38.69 y certificados TLS inválidos presentados a root18.,SUPPORTS
+El incidente en APP-36 fue causado por ransomware.,El log de PROXY-28 contiene entradas asociadas a 80.145.205.171 aún sin concluir.,SUPPORTS
+El incidente en PROXY-58 fue causado por ransomware.,Se observaron eventos relacionados con a8b0702d pendientes de clasificación.,SUPPORTS
+Se confirma defacement en el portal WEB-97.,El log de Apache registra una subida no autorizada de index.html desde 71.140.128.144 y la portada muestra un mensaje del atacante.,SUPPORTS
+El tráfico de auditor20 fue manipulado por un intermediario.,El equipo de respuesta escaló el caso de root16 para análisis adicional.,SUPPORTS
+El equipo DB-48 se comunica con un servidor C2.,Se observa tráfico cifrado regular del bot hacia 160.191.8.135 en el puerto 25.,SUPPORTS
+La página principal de APP-19 fue alterada por un atacante.,Se confirma explotación de CVE-2025-31124 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+Se confirma fuga de información a través de APP-26.,El SOC abrió un ticket para investigar la actividad en PROXY-28 a las 2025-01-02 04:47.,NOT_ENOUGH_INFO
+Se confirma una escalada de privilegios para la cuenta svc_sql72.,Se confirma explotación de CVE-2022-34342 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,La telemetría de WKS-10 registró cambios durante el periodo analizado.,SUPPORTS
+Se confirma defacement en el portal PROXY-02.,El control de integridad detectó la modificación del index del sitio DC-86 a las 2025-03-28 16:27.,SUPPORTS
+Se detectó un ataque MitM en la red de FW-98.,La evidencia no permite confirmar la presencia de un intermediario.,NOT_ENOUGH_INFO
+El servidor DC-41 sufrió intentos de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 82.230.79.68 hacia APP-16 a las 2025-10-23 01:12.,SUPPORTS
+El usuario root89 fue víctima de un ataque de phishing.,El encabezado revela dominio falsificado y la víctima mlopez80 reportó robo de credenciales.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-72.,La telemetría de DB-81 registró cambios durante el periodo analizado.,SUPPORTS
+Se detectó malware tipo troyano en PROXY-27.,El supuesto C2 hacia 48.138.168.164 corresponde a un servicio de actualización conocido.,REFUTES
+Se produjo un ataque de fuerza bruta contra APP-94.,Se observan autenticaciones fallidas sin volumen ni patrón suficiente para concluir fuerza bruta.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en APP-32.,El EDR registra la creación de un usuario administrador y el abuso del token de operador48 a las 2025-06-26 10:37.,SUPPORTS
+DC-07 no tiene mitigada la CVE-2025-48396.,El inventario muestra que WEB-89 ejecuta la build vulnerable a CVE-2018-3613 sin el parche aplicado.,SUPPORTS
+El equipo APP-39 se comunica con un servidor C2.,El DNS muestra resoluciones a dominios de comando y control asociados a AgentTesla desde WKS-51.,SUPPORTS
+La página principal de PROXY-78 fue alterada por un atacante.,Se documentó el evento desde 114.60.35.252 en el sistema de gestión de incidentes.,SUPPORTS
+El equipo SRV-75 está infectado con un troyano.,El antivirus emitió una detección genérica en SRV-24 sin nombre de familia ni muestra.,NOT_ENOUGH_INFO
+El atacante logró escalada de privilegios en DC-15.,No hay evidencia que vincule el incidente con la explotación de una vulnerabilidad.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra WEB-76.,El pico de tráfico correspondió a una campaña de marketing legítima previamente agendada.,REFUTES
+Hubo exfiltración de datos desde DB-19.,El proxy muestra una subida cifrada anómala a un dominio externo desde PROXY-60 a las 2025-09-28 22:59.,SUPPORTS
+Se detectó software espía en APP-82.,"Se reportó lentitud en el equipo de jperez37, pero no se encontró muestra para analizar.",NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra FW-25.,El monitor reporta 1261 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 8443 en PROXY-31.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta svc_sql14.,El log muestra que operador92 explotó CVE-2021-40926 y obtuvo una shell con privilegios SYSTEM en FW-05.,SUPPORTS
+Se confirma defacement en el portal APP-74.,"Usuarios reportan la portada distinta, pero no hay logs que confirmen una modificación maliciosa.",NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de soporte57.,Se correlacionaron varios eventos de seguridad asociados a APP-18.,REFUTES
+El incidente en SRV-63 fue causado por ransomware.,El análisis identifica la familia LockBit y registra cifrado masivo de archivos con extensión modificada en FW-75.,SUPPORTS
+La página principal de FW-57 fue alterada por un atacante.,Se observaron eventos relacionados con 236e709aed4e pendientes de clasificación.,SUPPORTS
+Se instaló un keylogger en el equipo de root10.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 94.137.18.194.,SUPPORTS
+Se registró un DDoS volumétrico contra APP-30.,El reporte menciona indicadores relacionados con AgentTesla en la red.,NOT_ENOUGH_INFO
+Se detectó un port scan dirigido a DB-05.,El firewall registra conexiones secuenciales a 6940 puertos desde 107.195.221.150 hacia DC-62 en pocos segundos.,SUPPORTS
+El binario 8881a60651eb es un troyano activo en APP-96.,El supuesto C2 hacia 97.79.216.159 corresponde a un servicio de actualización conocido.,REFUTES
+Se detectó una campaña de phishing dirigida a root44.,Se correlacionaron varios eventos de seguridad asociados a DB-60.,SUPPORTS
+El tráfico de soporte42 fue manipulado por un intermediario.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de auditor96.,SUPPORTS
+El servidor DB-38 sufrió intentos de fuerza bruta.,El equipo de respuesta escaló el caso de admin66 para análisis adicional.,SUPPORTS
+El sitio web de DB-18 sufrió un defacement.,El control de integridad detectó la modificación del index del sitio WKS-45 a las 2025-10-10 14:57.,SUPPORTS
+El dispositivo de backup78 tiene spyware activo.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 185.114.230.229.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WKS-61.,El reporte menciona indicadores relacionados con Mirai en la red.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de mlopez1.,El log muestra acceso de root42 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+Se detectó actividad de botnet en DC-57.,Se observa tráfico cifrado regular del bot hacia 119.154.51.138 en el puerto 445.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en DC-57 a las 2025-12-08 11:50.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta backup23.,Se confirma explotación de CVE-2021-34905 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra SRV-06.,El SIEM correlaciona ráfagas de autenticación fallida desde 153.173.252.189 hacia PROXY-35 a las 2025-03-09 06:35.,SUPPORTS
+Se confirma defacement en el portal WEB-04.,El SOC abrió un ticket para investigar la actividad en DB-53 a las 2025-06-17 07:55.,REFUTES
+Se confirma defacement en el portal SRV-74.,Se confirma explotación de CVE-2019-12194 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra SRV-02.,El SOC abrió un ticket para investigar la actividad en PROXY-18 a las 2025-03-08 10:02.,SUPPORTS
+El servidor PROXY-29 sufrió intentos de fuerza bruta.,La investigación sobre CVE-2022-3570 en SRV-60 continúa en curso.,NOT_ENOUGH_INFO
+La cuenta jperez98 fue blanco de un ataque de fuerza bruta.,El análisis confirma que los intentos correspondían a backup17 con la contraseña caducada; no fue fuerza bruta.,REFUTES
+El archivo detectado corresponde a ransomware.,La telemetría de WEB-14 registró cambios durante el periodo analizado.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en DB-31 a las 2025-11-20 08:20.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,El reporte menciona indicadores relacionados con FormBook en la red.,NOT_ENOUGH_INFO
+Se detectó software espía en FW-53.,Se observaron eventos relacionados con 93626b2604 pendientes de clasificación.,SUPPORTS
+La conexión de soporte28 fue interceptada por un ataque man-in-the-middle.,Hay indicios de un problema de red sin evidencia de interceptación.,NOT_ENOUGH_INFO
+La conexión de operador3 fue interceptada por un ataque man-in-the-middle.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de root94.,SUPPORTS
+El correo recibido por soporte71 es un intento de phishing.,La telemetría de APP-04 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de WKS-18.,El proxy muestra una subida cifrada anómala a un dominio externo desde PROXY-70 a las 2025-04-01 11:23.,SUPPORTS
+El incidente en WEB-04 fue causado por ransomware.,La revisión forense determina que no hubo cifrado; se trataba de un falso positivo del antivirus en DC-08.,REFUTES
+El host PROXY-82 forma parte de una botnet.,El EDR confirma FormBook en DC-07 con balizas periódicas (beaconing) hacia el C2 64.225.90.207.,SUPPORTS
+Hubo exfiltración de datos desde APP-53.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 157.117.248.88.,SUPPORTS
+Se detectó una campaña de phishing dirigida a backup77.,El encabezado revela dominio falsificado y la víctima jperez80 reportó robo de credenciales.,SUPPORTS
+El incidente en WEB-14 fue causado por ransomware.,Se documentó el evento desde 59.33.98.120 en el sistema de gestión de incidentes.,SUPPORTS
+Se detectó software espía en FW-52.,El análisis del binario 88d0b74c1d confirma funciones de keylogging y captura de pantalla en el equipo de mlopez45.,SUPPORTS
+Se detectó software espía en DB-30.,Se observaron eventos relacionados con 2301c495dbed pendientes de clasificación.,NOT_ENOUGH_INFO
+El equipo WEB-64 está infectado con un troyano.,El antivirus emitió una detección genérica en WEB-73 sin nombre de familia ni muestra.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra WKS-60.,El reporte menciona indicadores relacionados con Mirai en la red.,SUPPORTS
+Hubo acceso no autorizado a la cuenta jperez56.,El reporte menciona indicadores relacionados con FormBook en la red.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El equipo de respuesta escaló el caso de svc_sql45 para análisis adicional.,NOT_ENOUGH_INFO
+Se detectó una campaña de phishing dirigida a svc_sql68.,La alerta menciona un enlace externo sin determinar si es malicioso.,NOT_ENOUGH_INFO
+Se explotó una inyección SQL en el endpoint de DB-32.,Se correlacionaron varios eventos de seguridad asociados a SRV-78.,NOT_ENOUGH_INFO
+La cuenta svc_sql31 fue comprometida.,El log muestra acceso de jperez90 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,El WAF bloqueó payloads con UNION SELECT desde 25.217.204.223 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+Se detectó un ataque MitM en la red de FW-18.,El log de PROXY-68 contiene entradas asociadas a 140.226.195.89 aún sin concluir.,SUPPORTS
+Se confirma fuga de información a través de DC-44.,La transferencia hacia 125.220.228.68 corresponde a un respaldo programado en la nube corporativa; no es exfiltración.,REFUTES
+La cuenta backup82 fue blanco de un ataque de fuerza bruta.,Se documentó el evento desde 167.213.212.234 en el sistema de gestión de incidentes.,SUPPORTS
+El host APP-44 fue objeto de reconocimiento de red.,El IDS clasifica el patrón desde 165.19.221.165 como escaneo SYN completo contra WKS-59 a las 2025-08-01 23:04.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra APP-26.,Se correlacionaron varios eventos de seguridad asociados a PROXY-68.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de APP-42.,El SOC abrió un ticket para investigar la actividad en APP-38 a las 2025-10-02 16:47.,SUPPORTS
+Se registró un DDoS volumétrico contra DC-53.,El monitor reporta 4319 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 21 en WEB-50.,SUPPORTS
+El archivo detectado corresponde a ransomware.,Se documentó el evento desde 146.3.241.31 en el sistema de gestión de incidentes.,SUPPORTS
+La cuenta auditor30 fue blanco de un ataque de fuerza bruta.,Se observan 2194 fallos de autenticación SSH en el puerto 21 desde 99.76.94.1 contra la cuenta svc_sql70.,SUPPORTS
+La cuenta backup3 fue comprometida.,La evidencia no aclara si el acceso fue legítimo o malicioso.,NOT_ENOUGH_INFO
+La aplicación web es vulnerable a inyección SQL.,Se correlacionaron varios eventos de seguridad asociados a DB-12.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta backup49.,El log muestra que backup92 explotó CVE-2022-7768 y obtuvo una shell con privilegios SYSTEM en DB-62.,SUPPORTS
+La cuenta auditor56 fue blanco de un ataque de fuerza bruta.,El log de WKS-88 contiene entradas asociadas a 162.167.58.101 aún sin concluir.,REFUTES
+El servicio sufrió un ataque DDoS.,El monitor reporta 7225 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 139 en APP-93.,SUPPORTS
+El proceso obtuvo permisos de administrador en FW-56.,Se confirma explotación de CVE-2022-30948 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se registró un DDoS volumétrico contra PROXY-92.,El monitor reporta 1063 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 80 en APP-67.,SUPPORTS
+Se detectó actividad de botnet en DB-55.,Se observa tráfico cifrado regular del bot hacia 14.94.94.39 en el puerto 23.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta backup78.,El log muestra que mlopez57 explotó CVE-2018-31482 y obtuvo una shell con privilegios SYSTEM en SRV-07.,SUPPORTS
+Datos sensibles fueron extraídos del servidor DC-14.,La evidencia no aclara si los datos transferidos eran sensibles.,NOT_ENOUGH_INFO
+Se detectó un ataque MitM en la red de APP-64.,Se confirma un gateway falso en la red que redirige el tráfico de FW-30 a las 2025-03-17 20:41.,SUPPORTS
+La conexión de auditor41 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de DC-26 a las 2025-01-15 16:06.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DC-30.,El payload fue rechazado por validación del lado servidor y no alcanzó la base de datos.,REFUTES
+La caída de APP-67 se debió a un ataque DDoS.,El equipo de respuesta escaló el caso de svc_sql67 para análisis adicional.,SUPPORTS
+Se instaló un keylogger en el equipo de backup1.,El EDR identifica Mirai capturando pulsaciones de teclado y enviándolas a 72.191.107.11 desde DC-20.,SUPPORTS
+La página principal de SRV-97 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio FW-60 a las 2025-07-18 15:18.,SUPPORTS
+El sitio web de PROXY-24 sufrió un defacement.,"Usuarios reportan la portada distinta, pero no hay logs que confirmen una modificación maliciosa.",NOT_ENOUGH_INFO
+Se detectó actividad de botnet en WKS-87.,El DNS muestra resoluciones a dominios de comando y control asociados a FormBook desde PROXY-20.,SUPPORTS
+El proceso obtuvo permisos de administrador en DC-39.,El EDR registra la creación de un usuario administrador y el abuso del token de root47 a las 2025-10-15 14:07.,SUPPORTS
+El dispositivo de backup29 tiene spyware activo.,El reporte menciona indicadores relacionados con FormBook en la red.,NOT_ENOUGH_INFO
+Se detectó software espía en FW-62.,"Se reportó lentitud en el equipo de soporte48, pero no se encontró muestra para analizar.",NOT_ENOUGH_INFO
+La página principal de FW-11 fue alterada por un atacante.,El equipo de respuesta escaló el caso de soporte18 para análisis adicional.,NOT_ENOUGH_INFO
+Se confirma una infección de ransomware en el equipo APP-28.,Se documentó el evento desde 190.240.111.16 en el sistema de gestión de incidentes.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de mlopez11.,La evidencia no aclara si el acceso fue legítimo o malicioso.,NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de jperez41.,El SIEM confirma uso de credenciales de auditor4 filtradas en una brecha previa.,SUPPORTS
+La página principal de PROXY-89 fue alterada por un atacante.,La telemetría de WEB-51 registró cambios durante el periodo analizado.,SUPPORTS
+El atacante logró escalada de privilegios en DB-59.,El log muestra que auditor94 explotó CVE-2019-46095 y obtuvo una shell con privilegios SYSTEM en DC-57.,SUPPORTS
+El usuario root77 fue víctima de un ataque de phishing.,El log de WKS-69 contiene entradas asociadas a 162.106.19.72 aún sin concluir.,SUPPORTS
+FW-06 no tiene mitigada la CVE-2025-4787.,El escáner de vulnerabilidades confirma CVE-2019-15000 en DC-35 con la versión afectada del componente y exploit público disponible.,SUPPORTS
+La cuenta svc_sql48 fue comprometida.,Hay una alerta de acceso anómalo sin datos sobre IP ni horario.,NOT_ENOUGH_INFO
+El parámetro de búsqueda permite inyección SQL.,La telemetría de WKS-18 registró cambios durante el periodo analizado.,SUPPORTS
+Se detectó un ataque MitM en la red de FW-25.,La investigación sobre CVE-2020-7736 en DB-40 continúa en curso.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de root87.,"Se registra un login de jperez79 desde 120.254.103.155 en un país inusual, con MFA desactivado por el atacante a las 2025-08-20 16:18.",SUPPORTS
+Se detectó actividad de botnet en DC-51.,Se observa tráfico cifrado regular del bot hacia 12.218.25.204 en el puerto 25.,SUPPORTS
+El dispositivo de admin64 tiene spyware activo.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 68.221.207.218.,SUPPORTS
+El binario 0164011d9e es un troyano activo en DC-52.,El análisis estático del binario 94ef7aa819 revela rutinas de robo de credenciales propias de LockBit.,SUPPORTS
+La página principal de FW-35 fue alterada por un atacante.,El analista revisó la alerta vinculada al puerto 3306 en DB-59.,SUPPORTS
+Se registró un DDoS volumétrico contra APP-37.,La mitigación anti-DDoS absorbió un pico de 8527 veces el tráfico normal a las 2025-04-04 03:37.,SUPPORTS
+El tráfico de auditor62 fue manipulado por un intermediario.,La evidencia no permite confirmar la presencia de un intermediario.,NOT_ENOUGH_INFO
+El parámetro de búsqueda permite inyección SQL.,La telemetría de WEB-77 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+La página principal de SRV-98 fue alterada por un atacante.,El log de Apache registra una subida no autorizada de index.html desde 94.175.172.75 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se detectó un port scan dirigido a FW-49.,El SOC abrió un ticket para investigar la actividad en DB-32 a las 2025-06-28 12:22.,REFUTES
+El equipo PROXY-11 se comunica con un servidor C2.,El EDR confirma AgentTesla en SRV-22 con balizas periódicas (beaconing) hacia el C2 52.220.83.190.,SUPPORTS
+La caída de SRV-29 se debió a un ataque DDoS.,El monitor reporta 6233 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 80 en SRV-90.,SUPPORTS
+El atacante logró escalada de privilegios en APP-17.,El SOC abrió un ticket para investigar la actividad en PROXY-56 a las 2025-02-11 01:18.,SUPPORTS
+El incidente en DB-45 fue causado por ransomware.,El analista revisó la alerta vinculada al puerto 80 en SRV-16.,SUPPORTS
+Se detectó un ataque MitM en la red de DC-99.,Se confirma un gateway falso en la red que redirige el tráfico de PROXY-14 a las 2025-06-28 13:51.,SUPPORTS
+Se instaló un keylogger en el equipo de soporte70.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 180.183.12.23.,SUPPORTS
+Se detectó un ataque MitM en la red de DC-80.,El IDS detecta envenenamiento ARP desde 74.28.181.18 y certificados TLS inválidos presentados a admin9.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DC-41.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 25.,SUPPORTS
+El tráfico de mlopez91 fue manipulado por un intermediario.,Se confirma un gateway falso en la red que redirige el tráfico de SRV-16 a las 2025-09-03 23:55.,SUPPORTS
+El equipo DC-83 está infectado con un troyano.,El analista revisó la alerta vinculada al puerto 53 en DC-03.,SUPPORTS
+Se confirma defacement en el portal SRV-11.,El control de integridad detectó la modificación del index del sitio WKS-54 a las 2025-02-28 18:29.,SUPPORTS
+La caída de FW-92 se debió a un ataque DDoS.,El monitor reporta 5954 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 8443 en DC-08.,SUPPORTS
+La conexión de auditor59 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de DB-12 a las 2025-03-13 05:26.,SUPPORTS
+El atacante logró escalada de privilegios en PROXY-92.,El log muestra que mlopez58 explotó CVE-2022-19346 y obtuvo una shell con privilegios SYSTEM en PROXY-29.,SUPPORTS
+Se confirma defacement en el portal FW-97.,El equipo de respuesta escaló el caso de root75 para análisis adicional.,SUPPORTS
+La cuenta operador64 fue blanco de un ataque de fuerza bruta.,El analista revisó la alerta vinculada al puerto 139 en PROXY-07.,SUPPORTS
+El dispositivo de admin62 tiene spyware activo.,El SOC abrió un ticket para investigar la actividad en SRV-25 a las 2025-02-28 14:35.,REFUTES
+El equipo WKS-28 se comunica con un servidor C2.,El DNS muestra resoluciones a dominios de comando y control asociados a RedLine desde PROXY-05.,SUPPORTS
+Se detectó actividad de botnet en DB-05.,El analista revisó la alerta vinculada al puerto 21 en PROXY-47.,SUPPORTS
+La cuenta soporte47 fue blanco de un ataque de fuerza bruta.,Se observan 707 fallos de autenticación SSH en el puerto 161 desde 192.157.114.229 contra la cuenta soporte97.,SUPPORTS
+El incidente en SRV-83 fue causado por ransomware.,El reporte menciona indicadores relacionados con Cobalt Strike en la red.,SUPPORTS
+La cuenta svc_sql6 fue blanco de un ataque de fuerza bruta.,"Hay varios fallos de login en WKS-55, pero el log no conserva la IP de origen.",NOT_ENOUGH_INFO
+El sitio web de SRV-07 sufrió un defacement.,El control de integridad detectó la modificación del index del sitio PROXY-01 a las 2025-02-15 15:48.,SUPPORTS
+El sistema es vulnerable a CVE-2023-32246.,La prueba de concepto de CVE-2018-11215 se ejecutó con éxito contra el puerto 80 de WKS-93.,SUPPORTS
+Se realizó un escaneo de puertos contra DB-73.,El firewall registra conexiones secuenciales a 1074 puertos desde 155.128.47.214 hacia FW-12 en pocos segundos.,SUPPORTS
+Se detectó malware tipo troyano en FW-13.,"El sandbox clasifica 5d835d083e como Mirai, con persistencia en el registro y conexión C2 hacia 32.162.243.96.",SUPPORTS
+El host APP-46 fue objeto de reconocimiento de red.,El firewall registra conexiones secuenciales a 7998 puertos desde 117.156.210.56 hacia FW-14 en pocos segundos.,SUPPORTS
+El servidor DB-87 sufrió intentos de fuerza bruta.,El log de DB-56 contiene entradas asociadas a 80.67.181.223 aún sin concluir.,REFUTES
+Se instaló un keylogger en el equipo de admin88.,La evidencia no basta para confirmar la presencia de un keylogger.,NOT_ENOUGH_INFO
+Se detectó malware tipo troyano en DC-03.,"El sandbox clasifica 5d3b9f403481 como LockBit, con persistencia en el registro y conexión C2 hacia 106.253.246.28.",SUPPORTS
+Se confirma fuga de información a través de DC-62.,El proxy muestra una subida cifrada anómala a un dominio externo desde DB-52 a las 2025-07-23 22:53.,SUPPORTS
+Se detectó un ataque MitM en la red de SRV-92.,La revisión confirma que el gateway es el legítimo y la tabla ARP es correcta.,REFUTES
+Se detectó actividad de botnet en WEB-47.,Se observa tráfico cifrado regular del bot hacia 147.237.69.162 en el puerto 445.,SUPPORTS
+El atacante logró escalada de privilegios en DC-84.,El EDR registra la creación de un usuario administrador y el abuso del token de jperez78 a las 2025-12-26 06:17.,SUPPORTS
+El host SRV-52 fue objeto de reconocimiento de red.,Se documentó el evento desde 138.17.211.212 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+Hubo exfiltración de datos desde WKS-09.,El SOC abrió un ticket para investigar la actividad en DC-55 a las 2025-01-17 03:25.,NOT_ENOUGH_INFO
+El equipo WKS-48 está infectado con un troyano.,Se reportó un proceso sospechoso sin hash ni análisis disponible.,NOT_ENOUGH_INFO
+El host APP-34 fue objeto de reconocimiento de red.,El reporte menciona indicadores relacionados con Ryuk en la red.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de backup52.,"Se registra un login de root10 desde 25.135.134.136 en un país inusual, con MFA desactivado por el atacante a las 2025-02-16 21:56.",SUPPORTS
+El tráfico de mlopez40 fue manipulado por un intermediario.,Se documentó el evento desde 31.118.80.81 en el sistema de gestión de incidentes.,SUPPORTS
+Se registró un DDoS volumétrico contra PROXY-87.,Se confirma una botnet Conti generando peticiones masivas contra APP-82.,SUPPORTS
+Hubo exfiltración de datos desde DB-71.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 183.0.237.75.,SUPPORTS
+Se confirma una infección de ransomware en el equipo SRV-20.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en PROXY-21 a las 2025-11-25 20:14.,SUPPORTS
+Se detectó malware tipo troyano en DC-10.,El antivirus emitió una detección genérica en FW-72 sin nombre de familia ni muestra.,NOT_ENOUGH_INFO
+FW-16 no tiene mitigada la CVE-2025-20234.,El boletín menciona la vulnerabilidad sin confirmar si APP-75 está expuesto.,NOT_ENOUGH_INFO
+El binario 15e65034b6 es un troyano activo en WKS-46.,Se documentó el evento desde 11.11.149.33 en el sistema de gestión de incidentes.,REFUTES
+El dispositivo de jperez38 tiene spyware activo.,El equipo de respuesta escaló el caso de auditor72 para análisis adicional.,SUPPORTS
+La página principal de DC-06 fue alterada por un atacante.,La telemetría de PROXY-18 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+Hubo acceso no autorizado a la cuenta admin94.,Se documentó el evento desde 88.7.48.229 en el sistema de gestión de incidentes.,SUPPORTS
+El host APP-19 forma parte de una botnet.,El reporte menciona indicadores relacionados con Qakbot en la red.,NOT_ENOUGH_INFO
+El incidente en WKS-53 fue causado por ransomware.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en SRV-70 a las 2025-02-03 06:26.,SUPPORTS
+Se detectó un port scan dirigido a SRV-49.,El analista revisó la alerta vinculada al puerto 80 en DB-63.,REFUTES
+El servicio sufrió un ataque DDoS.,La telemetría de DB-72 registró cambios durante el periodo analizado.,SUPPORTS
+Se detectó un port scan dirigido a DB-60.,Se documentó el evento desde 188.201.24.234 en el sistema de gestión de incidentes.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de WKS-97.,El SOC abrió un ticket para investigar la actividad en WKS-35 a las 2025-04-02 19:29.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,El WAF bloqueó payloads con UNION SELECT desde 103.197.151.73 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+Se detectó un ataque MitM en la red de APP-99.,El IDS detecta envenenamiento ARP desde 10.182.237.234 y certificados TLS inválidos presentados a mlopez50.,SUPPORTS
+El servicio sufrió un ataque DDoS.,"Hubo lentitud en FW-36, pero no se capturaron métricas de tráfico para confirmar un DDoS.",NOT_ENOUGH_INFO
+Hubo acceso no autorizado a la cuenta mlopez52.,El SIEM confirma uso de credenciales de admin93 filtradas en una brecha previa.,SUPPORTS
+El incidente en SRV-58 fue causado por ransomware.,El reporte menciona indicadores relacionados con Cobalt Strike en la red.,NOT_ENOUGH_INFO
+Se detectó malware tipo troyano en DC-46.,El EDR confirma Qakbot inyectándose en procesos del sistema en PROXY-31 a las 2025-11-26 11:45.,SUPPORTS
+La conexión de operador74 fue interceptada por un ataque man-in-the-middle.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de admin91.,SUPPORTS
+DB-26 no tiene mitigada la CVE-2025-42056.,La telemetría de WEB-96 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+Se explotó una inyección SQL en el endpoint de FW-46.,El WAF bloqueó payloads con UNION SELECT desde 101.223.159.228 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+El servidor FW-05 sufrió intentos de fuerza bruta.,Se documentó el evento desde 200.158.199.225 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+El incidente en WEB-23 fue causado por ransomware.,El log muestra una detección genérica sin datos suficientes para confirmar ransomware.,NOT_ENOUGH_INFO
+El dispositivo de svc_sql95 tiene spyware activo.,El EDR identifica Conti capturando pulsaciones de teclado y enviándolas a 156.190.252.37 desde DC-02.,SUPPORTS
+El equipo PROXY-27 se comunica con un servidor C2.,El DNS muestra resoluciones a dominios de comando y control asociados a Conti desde WEB-48.,SUPPORTS
+La vulnerabilidad CVE-2021-6207 afecta a SRV-38.,La versión instalada en APP-88 no está en el rango afectado por CVE-2025-37644.,REFUTES
+Hubo acceso no autorizado a la cuenta auditor76.,El log muestra acceso de svc_sql58 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El incidente en DC-08 fue causado por ransomware.,La revisión forense determina que no hubo cifrado; se trataba de un falso positivo del antivirus en WEB-68.,REFUTES
+Se confirma una escalada de privilegios para la cuenta admin47.,El SOC abrió un ticket para investigar la actividad en PROXY-72 a las 2025-07-18 16:40.,SUPPORTS
+El usuario backup24 fue víctima de un ataque de phishing.,El adjunto 748cf451 resultó ser una factura legítima del proveedor habitual.,REFUTES
+Datos sensibles fueron extraídos del servidor APP-36.,Se correlacionaron varios eventos de seguridad asociados a WKS-67.,SUPPORTS
+Se detectó un port scan dirigido a DC-02.,El SOC abrió un ticket para investigar la actividad en SRV-93 a las 2025-01-19 01:33.,SUPPORTS
+Se detectó un port scan dirigido a DB-12.,El log de DB-32 contiene entradas asociadas a 59.227.79.178 aún sin concluir.,SUPPORTS
+Se detectó actividad de botnet en APP-64.,Las conexiones periódicas de WEB-43 hacia 93.197.166.173 son telemetría legítima del agente de inventario.,REFUTES
+El servidor SRV-48 sufrió intentos de fuerza bruta.,El análisis confirma que los intentos correspondían a soporte46 con la contraseña caducada; no fue fuerza bruta.,REFUTES
+La conexión de jperez85 fue interceptada por un ataque man-in-the-middle.,Se observaron eventos relacionados con cc75bce6 pendientes de clasificación.,NOT_ENOUGH_INFO
+El archivo detectado corresponde a ransomware.,"La alerta indica actividad sospechosa en WEB-19, pero no especifica familia ni comportamiento de cifrado.",NOT_ENOUGH_INFO
+El binario c879ae72 es un troyano activo en FW-08.,El EDR confirma Conti inyectándose en procesos del sistema en DC-06 a las 2025-04-06 08:37.,SUPPORTS
+El sistema es vulnerable a CVE-2023-39258.,La prueba de concepto de CVE-2025-16259 se ejecutó con éxito contra el puerto 161 de FW-83.,SUPPORTS
+El servidor DB-29 sufrió intentos de fuerza bruta.,Se observan 3405 fallos de autenticación SSH en el puerto 8443 desde 185.64.50.167 contra la cuenta auditor35.,SUPPORTS
+Se detectó software espía en WEB-65.,El EDR identifica Conti capturando pulsaciones de teclado y enviándolas a 149.104.104.193 desde FW-33.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 8080.,SUPPORTS
+El sistema es vulnerable a CVE-2024-47766.,El boletín menciona la vulnerabilidad sin confirmar si DC-22 está expuesto.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra DB-82.,Se observaron eventos relacionados con 63d403dc73 pendientes de clasificación.,SUPPORTS
+La vulnerabilidad CVE-2020-19630 afecta a APP-37.,El log de DB-50 contiene entradas asociadas a 168.68.168.88 aún sin concluir.,SUPPORTS
+Hubo acceso no autorizado a la cuenta mlopez63.,El log muestra acceso de operador80 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+La página principal de WKS-50 fue alterada por un atacante.,Se confirma explotación de CVE-2019-27714 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+La página principal de WKS-88 fue alterada por un atacante.,"Usuarios reportan la portada distinta, pero no hay logs que confirmen una modificación maliciosa.",NOT_ENOUGH_INFO
+Se confirma defacement en el portal SRV-71.,El log de Apache registra una subida no autorizada de index.html desde 113.247.30.158 y la portada muestra un mensaje del atacante.,SUPPORTS
+El host SRV-57 forma parte de una botnet.,El EDR confirma FormBook en PROXY-60 con balizas periódicas (beaconing) hacia el C2 109.48.98.81.,SUPPORTS
+El dispositivo de operador46 tiene spyware activo.,El proceso señalado es una herramienta de soporte remoto instalada y autorizada por TI.,REFUTES
+El binario db4c05a5d7f8 es un troyano activo en DC-47.,"El sandbox clasifica 324465285a5c como TrickBot, con persistencia en el registro y conexión C2 hacia 46.199.219.241.",SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en SRV-40.,SUPPORTS
+Hubo exfiltración de datos desde PROXY-25.,Se correlacionaron varios eventos de seguridad asociados a WEB-93.,SUPPORTS
+El tráfico de operador22 fue manipulado por un intermediario.,Se confirma un gateway falso en la red que redirige el tráfico de DB-79 a las 2025-07-25 08:16.,SUPPORTS
+La cuenta svc_sql44 fue comprometida.,El log muestra acceso de soporte55 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+La cuenta operador46 fue comprometida.,El reporte menciona indicadores relacionados con Cobalt Strike en la red.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta operador67.,No hay evidencia que vincule el incidente con la explotación de una vulnerabilidad.,NOT_ENOUGH_INFO
+El host WEB-14 forma parte de una botnet.,Se observa tráfico cifrado regular del bot hacia 52.6.172.18 en el puerto 8080.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El reporte menciona indicadores relacionados con Emotet en la red.,SUPPORTS
+El equipo DC-43 se comunica con un servidor C2.,El log de APP-19 contiene entradas asociadas a 175.76.139.120 aún sin concluir.,NOT_ENOUGH_INFO
+Hubo exfiltración de datos desde WEB-80.,El DLP bloqueó una transferencia de 6765 GB hacia 192.142.54.113 y registró archivos con datos personales saliendo de PROXY-89.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El equipo de respuesta escaló el caso de backup58 para análisis adicional.,SUPPORTS
+La vulnerabilidad CVE-2019-16822 afecta a WKS-34.,El reporte menciona indicadores relacionados con TrickBot en la red.,SUPPORTS
+Se instaló un keylogger en el equipo de svc_sql16.,El EDR identifica LockBit capturando pulsaciones de teclado y enviándolas a 133.96.35.245 desde FW-43.,SUPPORTS
+La cuenta admin31 fue comprometida.,El SIEM confirma uso de credenciales de auditor38 filtradas en una brecha previa.,SUPPORTS
+El dispositivo de operador9 tiene spyware activo.,El proceso señalado es una herramienta de soporte remoto instalada y autorizada por TI.,REFUTES
+El servidor PROXY-43 sufrió intentos de fuerza bruta.,Se observaron eventos relacionados con ff8b5b9346e4 pendientes de clasificación.,REFUTES
+La caída de WKS-63 se debió a un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 612 veces el tráfico normal a las 2025-09-09 01:05.,SUPPORTS
+El dispositivo de auditor53 tiene spyware activo.,Se observaron eventos relacionados con 9d5589b309d4 pendientes de clasificación.,SUPPORTS
+El host WKS-86 fue objeto de reconocimiento de red.,La evidencia no permite confirmar si fue reconocimiento o tráfico normal.,NOT_ENOUGH_INFO
+Datos sensibles fueron extraídos del servidor WEB-85.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 56.23.166.189.,SUPPORTS
+Datos sensibles fueron extraídos del servidor FW-72.,La evidencia no aclara si los datos transferidos eran sensibles.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra FW-43.,La mitigación anti-DDoS absorbió un pico de 8760 veces el tráfico normal a las 2025-09-24 03:35.,SUPPORTS
+Hubo exfiltración de datos desde DC-58.,El proxy muestra una subida cifrada anómala a un dominio externo desde WKS-97 a las 2025-09-15 12:29.,SUPPORTS
+La cuenta jperez13 fue comprometida.,Se marcó un inicio de sesión inusual de jperez39 sin confirmar la geolocalización ni el dispositivo.,NOT_ENOUGH_INFO
+La aplicación web es vulnerable a inyección SQL.,El equipo de respuesta escaló el caso de operador81 para análisis adicional.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de svc_sql49.,El SIEM confirma uso de credenciales de root24 filtradas en una brecha previa.,SUPPORTS
+El correo recibido por admin3 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 53d5cc0646 abierto por soporte31.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra DC-88.,El SIEM correlaciona ráfagas de autenticación fallida desde 49.36.70.97 hacia APP-75 a las 2025-11-17 23:18.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-87.,El log muestra una detección genérica sin datos suficientes para confirmar ransomware.,NOT_ENOUGH_INFO
+El host APP-79 forma parte de una botnet.,El DNS muestra resoluciones a dominios de comando y control asociados a AgentTesla desde APP-03.,SUPPORTS
+El usuario svc_sql17 fue víctima de un ataque de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 523a909862 abierto por auditor49.,SUPPORTS
+El proceso obtuvo permisos de administrador en APP-11.,Se confirma explotación de CVE-2021-1100 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+El tráfico de auditor5 fue manipulado por un intermediario.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de svc_sql10.,SUPPORTS
+El binario 2dc2266f6de0 es un troyano activo en DC-43.,"El sandbox clasifica 0594558371 como Mirai, con persistencia en el registro y conexión C2 hacia 40.245.115.181.",SUPPORTS
+Se detectó software espía en DC-71.,La evidencia no basta para confirmar la presencia de un keylogger.,NOT_ENOUGH_INFO
+Hubo exfiltración de datos desde DC-69.,Se observaron eventos relacionados con 5c92d797d1 pendientes de clasificación.,SUPPORTS
+El sitio web de SRV-77 sufrió un defacement.,Se correlacionaron varios eventos de seguridad asociados a FW-38.,NOT_ENOUGH_INFO
+Se detectó un port scan dirigido a WEB-87.,El reporte menciona indicadores relacionados con Conti en la red.,REFUTES
+Se detectó un inicio de sesión no autorizado de mlopez42.,El analista revisó la alerta vinculada al puerto 8443 en WKS-87.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de jperez21.,"Se registra un login de operador1 desde 188.157.224.106 en un país inusual, con MFA desactivado por el atacante a las 2025-06-23 02:07.",SUPPORTS
+La conexión de mlopez98 fue interceptada por un ataque man-in-the-middle.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de auditor84.,SUPPORTS
+El equipo FW-73 se comunica con un servidor C2.,El SOC abrió un ticket para investigar la actividad en FW-52 a las 2025-11-13 01:56.,NOT_ENOUGH_INFO
+La cuenta root95 fue blanco de un ataque de fuerza bruta.,El SOC abrió un ticket para investigar la actividad en PROXY-75 a las 2025-04-09 21:56.,SUPPORTS
+El host FW-69 forma parte de una botnet.,El log de DB-20 contiene entradas asociadas a 185.42.255.92 aún sin concluir.,SUPPORTS
+La vulnerabilidad CVE-2021-20094 afecta a FW-27.,La versión instalada en WEB-83 no está en el rango afectado por CVE-2024-18463.,REFUTES
+Se detectó una campaña de phishing dirigida a svc_sql70.,El encabezado revela dominio falsificado y la víctima backup76 reportó robo de credenciales.,SUPPORTS
+La caída de PROXY-50 se debió a un ataque DDoS.,Se documentó el evento desde 13.150.144.150 en el sistema de gestión de incidentes.,REFUTES
+Se registró un DDoS volumétrico contra PROXY-31.,El monitor reporta 1309 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 3389 en FW-17.,SUPPORTS
+Datos sensibles fueron extraídos del servidor FW-62.,La evidencia no aclara si los datos transferidos eran sensibles.,NOT_ENOUGH_INFO
+Se confirma defacement en el portal FW-47.,El control de integridad detectó la modificación del index del sitio PROXY-65 a las 2025-04-22 15:21.,SUPPORTS
+La cuenta svc_sql44 fue blanco de un ataque de fuerza bruta.,Se observaron eventos relacionados con ee8ff80e pendientes de clasificación.,SUPPORTS
+El usuario jperez12 fue víctima de un ataque de phishing.,La telemetría de SRV-21 registró cambios durante el periodo analizado.,SUPPORTS
+El proceso obtuvo permisos de administrador en PROXY-87.,Se confirma explotación de CVE-2019-36158 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de operador53.,El log muestra acceso de svc_sql7 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en WKS-03 a las 2025-02-15 11:39.,SUPPORTS
+Se detectó actividad de botnet en DC-72.,Se observa tráfico cifrado regular del bot hacia 18.109.158.164 en el puerto 3389.,SUPPORTS
+El incidente en DC-88 fue causado por ransomware.,El análisis descarta ransomware: el binario 6d7f1507e526 corresponde a un adware sin rutinas de cifrado.,REFUTES
+Se confirma defacement en el portal DB-15.,Se confirma explotación de CVE-2021-28629 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+El proceso obtuvo permisos de administrador en PROXY-08.,El SOC abrió un ticket para investigar la actividad en APP-93 a las 2025-10-27 18:34.,SUPPORTS
+La cuenta auditor9 fue comprometida.,Hay una alerta de acceso anómalo sin datos sobre IP ni horario.,NOT_ENOUGH_INFO
+La conexión de mlopez24 fue interceptada por un ataque man-in-the-middle.,La evidencia no permite confirmar la presencia de un intermediario.,NOT_ENOUGH_INFO
+El host WEB-72 forma parte de una botnet.,Se vio tráfico saliente periódico desde FW-33 sin identificar el destino.,NOT_ENOUGH_INFO
+El incidente en APP-54 fue causado por ransomware.,La telemetría de SRV-50 registró cambios durante el periodo analizado.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de jperez8.,Hay una alerta de acceso anómalo sin datos sobre IP ni horario.,NOT_ENOUGH_INFO
+El correo recibido por backup66 es un intento de phishing.,La telemetría de APP-52 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+La conexión de soporte24 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de DB-06 a las 2025-05-18 16:54.,SUPPORTS
+DB-74 no tiene mitigada la CVE-2020-42174.,El log de DB-66 contiene entradas asociadas a 129.114.87.205 aún sin concluir.,SUPPORTS
+El proceso obtuvo permisos de administrador en APP-83.,Se correlacionaron varios eventos de seguridad asociados a FW-63.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en PROXY-81.,SUPPORTS
+El binario f91977db es un troyano activo en WKS-93.,El análisis estático del binario e49d21a221 revela rutinas de robo de credenciales propias de RedLine.,SUPPORTS
+El usuario svc_sql34 fue víctima de un ataque de phishing.,"Se reportó un correo sospechoso de mlopez36, pero no se conservó el mensaje para su análisis.",NOT_ENOUGH_INFO
+El host WEB-70 forma parte de una botnet.,El DNS muestra resoluciones a dominios de comando y control asociados a Cobalt Strike desde PROXY-89.,SUPPORTS
+El dispositivo de mlopez19 tiene spyware activo.,El EDR identifica Cobalt Strike capturando pulsaciones de teclado y enviándolas a 42.229.213.183 desde FW-99.,SUPPORTS
+La cuenta auditor34 fue blanco de un ataque de fuerza bruta.,Se observan autenticaciones fallidas sin volumen ni patrón suficiente para concluir fuerza bruta.,NOT_ENOUGH_INFO
+La vulnerabilidad CVE-2022-31164 afecta a WKS-50.,"Se listó CVE-2019-23454 en un reporte, pero no se verificó la versión instalada en WEB-81.",NOT_ENOUGH_INFO
+Se detectó actividad de botnet en DC-41.,El EDR confirma Ryuk en DC-82 con balizas periódicas (beaconing) hacia el C2 64.247.86.173.,SUPPORTS
+Se realizó un escaneo de puertos contra FW-49.,Se observa sondeo a los puertos 3306 y adyacentes desde una única IP 116.230.190.18.,SUPPORTS
+El host FW-18 forma parte de una botnet.,Se observa tráfico cifrado regular del bot hacia 37.212.233.52 en el puerto 443.,SUPPORTS
+El servidor SRV-51 sufrió intentos de fuerza bruta.,La evidencia no indica cuántos intentos ocurrieron ni desde dónde.,NOT_ENOUGH_INFO
+La página principal de FW-40 fue alterada por un atacante.,El cambio en la portada fue un despliegue autorizado del equipo de marketing.,REFUTES
+La conexión de mlopez4 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de FW-41 a las 2025-10-09 05:47.,SUPPORTS
+El sistema es vulnerable a CVE-2022-29925.,La versión instalada en DC-02 no está en el rango afectado por CVE-2021-17666.,REFUTES
+El equipo WEB-43 está infectado con un troyano.,El supuesto C2 hacia 82.158.213.119 corresponde a un servicio de actualización conocido.,REFUTES
+Se confirma una infección de ransomware en el equipo WEB-23.,Se documentó el evento desde 73.34.127.164 en el sistema de gestión de incidentes.,SUPPORTS
+El proceso obtuvo permisos de administrador en DB-15.,El EDR registra la creación de un usuario administrador y el abuso del token de root86 a las 2025-09-25 18:27.,SUPPORTS
+FW-51 no tiene mitigada la CVE-2018-29990.,El analista revisó la alerta vinculada al puerto 1433 en FW-40.,NOT_ENOUGH_INFO
+El equipo APP-06 se comunica con un servidor C2.,El EDR confirma Cobalt Strike en PROXY-37 con balizas periódicas (beaconing) hacia el C2 105.206.18.32.,SUPPORTS
+Se confirma defacement en el portal APP-05.,Se observa un cambio visual en WKS-74 sin evidencia de acceso no autorizado.,NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de backup76.,"Se registra un login de jperez88 desde 136.143.199.232 en un país inusual, con MFA desactivado por el atacante a las 2025-02-24 03:47.",SUPPORTS
+La cuenta auditor84 fue blanco de un ataque de fuerza bruta.,Se observan 2402 fallos de autenticación SSH en el puerto 25 desde 164.31.4.114 contra la cuenta root1.,SUPPORTS
+La página principal de PROXY-59 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio PROXY-06 a las 2025-11-07 18:36.,SUPPORTS
+Se confirma defacement en el portal DB-39.,El log de Apache registra una subida no autorizada de index.html desde 196.185.123.45 y la portada muestra un mensaje del atacante.,SUPPORTS
+La cuenta jperez84 fue blanco de un ataque de fuerza bruta.,El SOC abrió un ticket para investigar la actividad en FW-76 a las 2025-06-03 13:20.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de FW-97.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 168.254.99.92.,SUPPORTS
+Se detectó malware tipo troyano en WEB-57.,El equipo de respuesta escaló el caso de mlopez85 para análisis adicional.,NOT_ENOUGH_INFO
+El parámetro de búsqueda permite inyección SQL.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en DB-35.,SUPPORTS
+El incidente en SRV-15 fue causado por ransomware.,Se documentó el evento desde 174.129.236.117 en el sistema de gestión de incidentes.,SUPPORTS
+El equipo WKS-69 se comunica con un servidor C2.,Se observa tráfico cifrado regular del bot hacia 51.145.152.117 en el puerto 3389.,SUPPORTS
+Se confirma una infección de ransomware en el equipo DC-60.,"La alerta indica actividad sospechosa en PROXY-97, pero no especifica familia ni comportamiento de cifrado.",NOT_ENOUGH_INFO
+Datos sensibles fueron extraídos del servidor WKS-23.,El reporte menciona indicadores relacionados con RedLine en la red.,SUPPORTS
+El tráfico de operador34 fue manipulado por un intermediario.,Hay indicios de un problema de red sin evidencia de interceptación.,NOT_ENOUGH_INFO
+Datos sensibles fueron extraídos del servidor WEB-58.,El DLP bloqueó una transferencia de 3493 GB hacia 11.59.69.185 y registró archivos con datos personales saliendo de DC-36.,SUPPORTS
+Se confirma fuga de información a través de SRV-99.,"Se observó tráfico saliente elevado en APP-62, pero no se identificó el destino ni el contenido.",NOT_ENOUGH_INFO
+El correo recibido por soporte21 es un intento de phishing.,El analista revisó la alerta vinculada al puerto 5985 en PROXY-42.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,El WAF bloqueó payloads con UNION SELECT desde 16.83.41.78 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+Se detectó un ataque MitM en la red de FW-32.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de backup53.,SUPPORTS
+El sitio web de WEB-74 sufrió un defacement.,"Usuarios reportan la portada distinta, pero no hay logs que confirmen una modificación maliciosa.",NOT_ENOUGH_INFO
+El equipo PROXY-52 está infectado con un troyano.,La evidencia no confirma si el binario es malicioso o legítimo.,NOT_ENOUGH_INFO
+Se instaló un keylogger en el equipo de svc_sql10.,El equipo de respuesta escaló el caso de jperez43 para análisis adicional.,SUPPORTS
+Se detectó actividad de botnet en DB-31.,Se observa tráfico cifrado regular del bot hacia 77.175.125.135 en el puerto 3306.,SUPPORTS
+El incidente en FW-83 fue causado por ransomware.,El equipo de respuesta escaló el caso de mlopez22 para análisis adicional.,SUPPORTS
+Se confirma fuga de información a través de FW-14.,El DLP bloqueó una transferencia de 133 GB hacia 11.241.64.227 y registró archivos con datos personales saliendo de PROXY-25.,SUPPORTS
+Se detectó un port scan dirigido a SRV-72.,Se observa sondeo a los puertos 8080 y adyacentes desde una única IP 192.35.194.174.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,El endpoint usa consultas parametrizadas y el intento desde 112.20.39.189 devolvió error controlado; no hay inyección.,REFUTES
+Se confirma una escalada de privilegios para la cuenta svc_sql75.,El log menciona actividad de mlopez45 sin detalle sobre cambios de privilegios.,NOT_ENOUGH_INFO
+Se confirma una escalada de privilegios para la cuenta auditor18.,El log menciona actividad de operador87 sin detalle sobre cambios de privilegios.,NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de backup55.,El log muestra acceso de soporte36 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El sistema es vulnerable a CVE-2022-20017.,La telemetría de WEB-20 registró cambios durante el periodo analizado.,SUPPORTS
+El proceso obtuvo permisos de administrador en WKS-15.,El reporte menciona indicadores relacionados con Conti en la red.,SUPPORTS
+El sitio web de DB-03 sufrió un defacement.,Se confirma explotación de CVE-2018-6659 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de WEB-34.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 161.,SUPPORTS
+La caída de WEB-52 se debió a un ataque DDoS.,La investigación sobre CVE-2019-20396 en PROXY-02 continúa en curso.,SUPPORTS
+El tráfico de jperez37 fue manipulado por un intermediario.,Se confirma un gateway falso en la red que redirige el tráfico de PROXY-18 a las 2025-06-04 16:18.,SUPPORTS
+El equipo DC-32 está infectado con un troyano.,El análisis estático del binario c925c920 revela rutinas de robo de credenciales propias de Mirai.,SUPPORTS
+El proceso obtuvo permisos de administrador en FW-53.,"Se detectó un proceso con permisos elevados en FW-47, pero no se determinó cómo los obtuvo.",NOT_ENOUGH_INFO
+Se produjo un ataque de fuerza bruta contra WEB-05.,El SIEM correlaciona ráfagas de autenticación fallida desde 36.94.184.21 hacia PROXY-58 a las 2025-11-12 16:36.,SUPPORTS
+El sistema es vulnerable a CVE-2020-45766.,La prueba de concepto de CVE-2024-5908 se ejecutó con éxito contra el puerto 443 de APP-58.,SUPPORTS
+Se detectó un port scan dirigido a PROXY-21.,Hay actividad de red inusual sin patrón claro de escaneo.,NOT_ENOUGH_INFO
+El archivo detectado corresponde a ransomware.,Se observaron eventos relacionados con 721bfc7212 pendientes de clasificación.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,Se correlacionaron varios eventos de seguridad asociados a WEB-48.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra WKS-75.,La evidencia no permite distinguir entre un pico legítimo y un ataque.,NOT_ENOUGH_INFO
+El binario 109f82474a9d es un troyano activo en APP-75.,El log de WKS-15 contiene entradas asociadas a 62.154.119.68 aún sin concluir.,SUPPORTS
+La cuenta operador70 fue blanco de un ataque de fuerza bruta.,"El log de APP-71 registra 1847 intentos fallidos de login desde 96.140.182.81 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+El tráfico de svc_sql64 fue manipulado por un intermediario.,El IDS detecta envenenamiento ARP desde 183.101.186.12 y certificados TLS inválidos presentados a operador96.,SUPPORTS
+El incidente en SRV-14 fue causado por ransomware.,La telemetría de FW-94 registró cambios durante el periodo analizado.,SUPPORTS
+Se detectó malware tipo troyano en APP-65.,El SOC abrió un ticket para investigar la actividad en SRV-14 a las 2025-07-17 10:24.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de APP-46.,"La auditoría confirma sanitización de entradas mediante ORM, descartando inyección SQL.",REFUTES
+Se detectó actividad de botnet en SRV-95.,El DNS muestra resoluciones a dominios de comando y control asociados a Conti desde WEB-74.,SUPPORTS
+Se instaló un keylogger en el equipo de root49.,El log de DB-52 contiene entradas asociadas a 15.170.174.87 aún sin concluir.,SUPPORTS
+El incidente en SRV-83 fue causado por ransomware.,El analista revisó la alerta vinculada al puerto 135 en DC-91.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de DC-39.,Se correlacionaron varios eventos de seguridad asociados a SRV-81.,SUPPORTS
+Hubo acceso no autorizado a la cuenta operador18.,El SIEM confirma uso de credenciales de admin82 filtradas en una brecha previa.,SUPPORTS
+La cuenta root42 fue comprometida.,"Se registra un login de jperez93 desde 31.11.40.218 en un país inusual, con MFA desactivado por el atacante a las 2025-03-15 17:36.",SUPPORTS
+La vulnerabilidad CVE-2019-4640 afecta a DB-85.,La prueba de concepto de CVE-2020-31570 se ejecutó con éxito contra el puerto 3306 de FW-54.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta backup55.,La investigación sobre CVE-2025-24347 en PROXY-50 continúa en curso.,SUPPORTS
+El dispositivo de mlopez3 tiene spyware activo.,El análisis del binario e0099a03a3fd confirma funciones de keylogging y captura de pantalla en el equipo de soporte34.,SUPPORTS
+El usuario jperez55 fue víctima de un ataque de phishing.,La investigación sobre CVE-2019-27309 en DB-18 continúa en curso.,REFUTES
+Se detectó un port scan dirigido a APP-67.,El log de PROXY-57 contiene entradas asociadas a 87.139.86.80 aún sin concluir.,REFUTES
+El host SRV-62 fue objeto de reconocimiento de red.,Se observaron eventos relacionados con 8f9e1a543f33 pendientes de clasificación.,SUPPORTS
+El correo recibido por mlopez79 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso e03f0cf3b51f abierto por backup3.,SUPPORTS
+Se detectó software espía en WKS-36.,La evidencia no basta para confirmar la presencia de un keylogger.,NOT_ENOUGH_INFO
+Datos sensibles fueron extraídos del servidor WKS-25.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 46.200.237.245.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,El WAF bloqueó payloads con UNION SELECT desde 82.84.9.232 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+El incidente en DC-35 fue causado por ransomware.,El EDR reporta TrickBot ejecutando cifrado de 2131 archivos y eliminación de shadow copies.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de jperez13.,El log muestra acceso de auditor33 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+Se confirma fuga de información a través de PROXY-80.,Se observaron eventos relacionados con 033a93ef65 pendientes de clasificación.,NOT_ENOUGH_INFO
+La caída de DB-45 se debió a un ataque DDoS.,La investigación sobre CVE-2020-4680 en WEB-86 continúa en curso.,SUPPORTS
+El atacante logró escalada de privilegios en WKS-14.,Se correlacionaron varios eventos de seguridad asociados a DC-70.,SUPPORTS
+PROXY-04 no tiene mitigada la CVE-2024-42235.,El inventario muestra que FW-27 ejecuta la build vulnerable a CVE-2023-17126 sin el parche aplicado.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El reporte menciona indicadores relacionados con Mirai en la red.,SUPPORTS
+Datos sensibles fueron extraídos del servidor WEB-01.,La investigación sobre CVE-2022-28181 en APP-42 continúa en curso.,NOT_ENOUGH_INFO
+Se detectó actividad de botnet en DB-31.,Se observa tráfico cifrado regular del bot hacia 139.49.22.20 en el puerto 443.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta jperez17.,El EDR registra la creación de un usuario administrador y el abuso del token de auditor22 a las 2025-09-25 14:04.,SUPPORTS
+La cuenta root32 fue blanco de un ataque de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 150.38.19.139 hacia SRV-42 a las 2025-11-01 03:23.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de auditor73.,"Se registra un login de operador98 desde 164.232.51.127 en un país inusual, con MFA desactivado por el atacante a las 2025-08-03 15:44.",SUPPORTS
+Se detectó un inicio de sesión no autorizado de admin71.,El SOC abrió un ticket para investigar la actividad en DC-33 a las 2025-06-12 07:35.,NOT_ENOUGH_INFO
+La cuenta root72 fue comprometida.,"Se registra un login de auditor61 desde 130.233.59.31 en un país inusual, con MFA desactivado por el atacante a las 2025-09-10 04:20.",SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 53.,SUPPORTS
+La vulnerabilidad CVE-2025-49042 afecta a SRV-36.,La prueba de concepto de CVE-2020-47410 se ejecutó con éxito contra el puerto 22 de FW-71.,SUPPORTS
+La vulnerabilidad CVE-2022-7748 afecta a SRV-85.,El inventario muestra que DC-06 ejecuta la build vulnerable a CVE-2021-44993 sin el parche aplicado.,SUPPORTS
+DC-44 no tiene mitigada la CVE-2018-23540.,"El componente vulnerable no está habilitado, por lo que CVE-2020-27862 no es explotable aquí.",REFUTES
+Se confirma una escalada de privilegios para la cuenta soporte72.,Se confirma explotación de CVE-2022-1606 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DC-68.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 23.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,Se correlacionaron varios eventos de seguridad asociados a WKS-98.,SUPPORTS
+Se confirma defacement en el portal APP-85.,El control de integridad detectó la modificación del index del sitio PROXY-57 a las 2025-07-12 12:49.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra FW-56.,El SIEM correlaciona ráfagas de autenticación fallida desde 189.99.229.165 hacia SRV-73 a las 2025-07-03 12:52.,SUPPORTS
+Datos sensibles fueron extraídos del servidor FW-98.,El DLP bloqueó una transferencia de 3186 GB hacia 116.75.26.243 y registró archivos con datos personales saliendo de FW-42.,SUPPORTS
+Se detectó un ataque MitM en la red de FW-72.,"El certificado inválido se debió a un reloj desincronizado en el equipo, no a un MitM.",REFUTES
+El host SRV-50 fue objeto de reconocimiento de red.,La telemetría de PROXY-12 registró cambios durante el periodo analizado.,SUPPORTS
+El servicio sufrió un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 4377 veces el tráfico normal a las 2025-07-16 20:32.,SUPPORTS
+La cuenta root68 fue comprometida.,La revisión confirma que era una sesión válida del propio mlopez69 desde la VPN corporativa.,REFUTES
+Se confirma defacement en el portal FW-91.,El control de integridad detectó la modificación del index del sitio DB-97 a las 2025-05-10 06:40.,SUPPORTS
+El host DB-64 forma parte de una botnet.,El DNS muestra resoluciones a dominios de comando y control asociados a AgentTesla desde SRV-41.,SUPPORTS
+Se confirma una infección de ransomware en el equipo SRV-74.,No hay registros de cifrado ni nota de rescate; la evidencia disponible es insuficiente.,NOT_ENOUGH_INFO
+Se realizó un escaneo de puertos contra FW-44.,El IDS clasifica el patrón desde 140.57.218.37 como escaneo SYN completo contra DC-21 a las 2025-11-20 02:47.,SUPPORTS
+Se detectó un ataque MitM en la red de SRV-05.,"El certificado inválido se debió a un reloj desincronizado en el equipo, no a un MitM.",REFUTES
+La aplicación web es vulnerable a inyección SQL.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en APP-36.,SUPPORTS
+La cuenta svc_sql7 fue comprometida.,El log muestra acceso de jperez29 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El servicio sufrió un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 8119 veces el tráfico normal a las 2025-05-20 14:33.,SUPPORTS
+Hubo acceso no autorizado a la cuenta root33.,"Se registra un login de backup78 desde 16.56.78.216 en un país inusual, con MFA desactivado por el atacante a las 2025-05-27 16:18.",SUPPORTS
+El sistema es vulnerable a CVE-2023-33924.,Se observaron eventos relacionados con cd299fed2d pendientes de clasificación.,SUPPORTS
+Se detectó software espía en APP-55.,El análisis del binario f0c8a7f88a confirma funciones de keylogging y captura de pantalla en el equipo de soporte63.,SUPPORTS
+Se realizó un escaneo de puertos contra SRV-99.,Se observa sondeo a los puertos 8080 y adyacentes desde una única IP 112.172.23.167.,SUPPORTS
+El sitio web de FW-90 sufrió un defacement.,Se documentó el evento desde 151.209.35.164 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+La cuenta soporte5 fue comprometida.,La evidencia no aclara si el acceso fue legítimo o malicioso.,NOT_ENOUGH_INFO
+Hubo acceso no autorizado a la cuenta soporte92.,El reporte menciona indicadores relacionados con LockBit en la red.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra DC-92.,Se observan 2131 fallos de autenticación SSH en el puerto 3306 desde 70.96.209.149 contra la cuenta svc_sql2.,SUPPORTS
+El dispositivo de root68 tiene spyware activo.,"Se reportó lentitud en el equipo de soporte59, pero no se encontró muestra para analizar.",NOT_ENOUGH_INFO
+La cuenta root44 fue comprometida.,La evidencia no aclara si el acceso fue legítimo o malicioso.,NOT_ENOUGH_INFO
+La vulnerabilidad CVE-2018-26891 afecta a DC-65.,Se documentó el evento desde 24.76.122.12 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+El usuario operador18 fue víctima de un ataque de phishing.,El encabezado revela dominio falsificado y la víctima auditor63 reportó robo de credenciales.,SUPPORTS
+El tráfico de operador35 fue manipulado por un intermediario.,La revisión confirma que el gateway es el legítimo y la tabla ARP es correcta.,REFUTES
+Se confirma una infección de ransomware en el equipo WEB-82.,Se documentó el evento desde 33.28.91.99 en el sistema de gestión de incidentes.,SUPPORTS
+Se detectó software espía en WKS-12.,El EDR identifica Conti capturando pulsaciones de teclado y enviándolas a 145.85.24.30 desde SRV-51.,SUPPORTS
+La conexión de root88 fue interceptada por un ataque man-in-the-middle.,Hay indicios de un problema de red sin evidencia de interceptación.,NOT_ENOUGH_INFO
+Se confirma una escalada de privilegios para la cuenta jperez72.,El log de FW-81 contiene entradas asociadas a 145.211.169.98 aún sin concluir.,SUPPORTS
+La caída de DB-13 se debió a un ataque DDoS.,La evidencia no permite distinguir entre un pico legítimo y un ataque.,NOT_ENOUGH_INFO
+DC-83 no tiene mitigada la CVE-2022-17300.,El inventario muestra que APP-29 ejecuta la build vulnerable a CVE-2019-3499 sin el parche aplicado.,SUPPORTS
+Se detectó malware tipo troyano en WEB-27.,La investigación sobre CVE-2019-45795 en PROXY-13 continúa en curso.,NOT_ENOUGH_INFO
+Se detectó una campaña de phishing dirigida a root23.,El equipo de respuesta escaló el caso de svc_sql7 para análisis adicional.,REFUTES
+El correo recibido por backup97 es un intento de phishing.,"Se reportó un correo sospechoso de auditor36, pero no se conservó el mensaje para su análisis.",NOT_ENOUGH_INFO
+El servidor PROXY-91 sufrió intentos de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 20.113.42.252 hacia DB-52 a las 2025-08-09 17:37.,SUPPORTS
+El sitio web de DC-38 sufrió un defacement.,Se confirma explotación de CVE-2022-42411 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+Se confirma una infección de ransomware en el equipo DC-11.,La revisión forense determina que no hubo cifrado; se trataba de un falso positivo del antivirus en WEB-32.,REFUTES
+Se produjo un ataque de fuerza bruta contra WKS-62.,"El log de DC-94 registra 23 intentos fallidos de login desde 69.184.124.233 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Se confirma fuga de información a través de FW-18.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 71.31.238.8.,SUPPORTS
+Se detectó actividad de botnet en APP-74.,El EDR confirma Ryuk en SRV-76 con balizas periódicas (beaconing) hacia el C2 198.52.88.17.,SUPPORTS
+Se confirma defacement en el portal DC-88.,Se confirma explotación de CVE-2024-35273 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+El correo recibido por root3 es un intento de phishing.,Se correlacionaron varios eventos de seguridad asociados a PROXY-90.,SUPPORTS
+Se confirma fuga de información a través de SRV-98.,El SOC abrió un ticket para investigar la actividad en WEB-88 a las 2025-07-17 11:47.,SUPPORTS
+La vulnerabilidad CVE-2019-39282 afecta a WKS-98.,El inventario muestra que WEB-83 ejecuta la build vulnerable a CVE-2022-24711 sin el parche aplicado.,SUPPORTS
+El sitio web de WEB-68 sufrió un defacement.,El control de integridad confirma que el index no fue alterado por terceros.,REFUTES
+El host DC-39 forma parte de una botnet.,Las conexiones periódicas de DB-38 hacia 57.207.222.75 son telemetría legítima del agente de inventario.,REFUTES
+La aplicación web es vulnerable a inyección SQL.,El WAF bloqueó payloads con UNION SELECT desde 112.103.29.226 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+Se confirma fuga de información a través de APP-54.,El DLP bloqueó una transferencia de 8308 GB hacia 52.198.107.76 y registró archivos con datos personales saliendo de PROXY-20.,SUPPORTS
+La caída de DB-25 se debió a un ataque DDoS.,La investigación sobre CVE-2018-34628 en WKS-87 continúa en curso.,SUPPORTS
+La conexión de svc_sql89 fue interceptada por un ataque man-in-the-middle.,El IDS detecta envenenamiento ARP desde 182.83.182.192 y certificados TLS inválidos presentados a root61.,SUPPORTS
+La cuenta jperez68 fue comprometida.,No hubo compromiso: la alerta correspondió a un cambio de dispositivo autorizado.,REFUTES
+La conexión de root26 fue interceptada por un ataque man-in-the-middle.,"auditor52 reportó una advertencia de certificado, pero no se capturó el tráfico para analizarlo.",NOT_ENOUGH_INFO
+Se detectó software espía en WKS-84.,El EDR identifica LockBit capturando pulsaciones de teclado y enviándolas a 77.60.99.106 desde DB-68.,SUPPORTS
+Se detectó malware tipo troyano en DC-39.,Se documentó el evento desde 130.106.106.16 en el sistema de gestión de incidentes.,SUPPORTS
+El tráfico de svc_sql44 fue manipulado por un intermediario.,El IDS detecta envenenamiento ARP desde 168.80.190.209 y certificados TLS inválidos presentados a mlopez76.,SUPPORTS
+La caída de DB-98 se debió a un ataque DDoS.,La investigación sobre CVE-2018-48587 en SRV-12 continúa en curso.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de PROXY-40.,El log de APP-84 contiene entradas asociadas a 105.239.109.159 aún sin concluir.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta mlopez34.,El EDR registra la creación de un usuario administrador y el abuso del token de soporte74 a las 2025-01-01 20:04.,SUPPORTS
+El tráfico de admin58 fue manipulado por un intermediario.,El SOC abrió un ticket para investigar la actividad en APP-13 a las 2025-04-08 08:24.,SUPPORTS
+El sitio web de WEB-67 sufrió un defacement.,El log de Apache registra una subida no autorizada de index.html desde 190.5.26.235 y la portada muestra un mensaje del atacante.,SUPPORTS
+El dispositivo de root74 tiene spyware activo.,El binario a4192120 resultó ser un componente legítimo del sistema operativo.,REFUTES
+El equipo SRV-31 se comunica con un servidor C2.,La investigación sobre CVE-2024-23639 en APP-97 continúa en curso.,NOT_ENOUGH_INFO
+Se detectó software espía en WKS-62.,La evidencia no basta para confirmar la presencia de un keylogger.,NOT_ENOUGH_INFO
+El parámetro de búsqueda permite inyección SQL.,El equipo de respuesta escaló el caso de jperez65 para análisis adicional.,SUPPORTS
+El proceso obtuvo permisos de administrador en SRV-38.,El equipo de respuesta escaló el caso de operador65 para análisis adicional.,SUPPORTS
+El correo recibido por operador70 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 60604a65e5 abierto por soporte71.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta root93.,El log muestra que auditor31 explotó CVE-2019-30781 y obtuvo una shell con privilegios SYSTEM en PROXY-83.,SUPPORTS
+Se detectó software espía en FW-22.,El análisis del binario 68f200b7 confirma funciones de keylogging y captura de pantalla en el equipo de soporte19.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El análisis identifica la familia Ryuk y registra cifrado masivo de archivos con extensión modificada en WEB-18.,SUPPORTS
+El binario 673770f78a es un troyano activo en DC-43.,El reporte menciona indicadores relacionados con Emotet en la red.,SUPPORTS
+DC-86 no tiene mitigada la CVE-2022-31718.,El inventario muestra que PROXY-72 ejecuta la build vulnerable a CVE-2021-15460 sin el parche aplicado.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WKS-59.,El EDR reporta Emotet ejecutando cifrado de 7101 archivos y eliminación de shadow copies.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-83.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en DB-06 a las 2025-01-01 11:08.,SUPPORTS
+El servicio sufrió un ataque DDoS.,Se confirma una botnet Conti generando peticiones masivas contra APP-12.,SUPPORTS
+El sistema es vulnerable a CVE-2025-13809.,El inventario muestra que DC-19 ejecuta la build vulnerable a CVE-2021-35857 sin el parche aplicado.,SUPPORTS
+El sistema es vulnerable a CVE-2024-34197.,El escáner de vulnerabilidades confirma CVE-2019-18492 en PROXY-58 con la versión afectada del componente y exploit público disponible.,SUPPORTS
+Se detectó malware tipo troyano en FW-82.,El EDR confirma FormBook inyectándose en procesos del sistema en DB-07 a las 2025-06-24 06:25.,SUPPORTS
+El sistema es vulnerable a CVE-2023-28655.,El analista revisó la alerta vinculada al puerto 3389 en APP-32.,SUPPORTS
+El proceso obtuvo permisos de administrador en PROXY-85.,La telemetría de FW-79 registró cambios durante el periodo analizado.,REFUTES
+Se confirma defacement en el portal FW-56.,El reporte menciona indicadores relacionados con AgentTesla en la red.,NOT_ENOUGH_INFO
+Se detectó un port scan dirigido a FW-32.,La investigación sobre CVE-2019-48888 en APP-93 continúa en curso.,NOT_ENOUGH_INFO
+El incidente en WKS-73 fue causado por ransomware.,El EDR reporta Cobalt Strike ejecutando cifrado de 2169 archivos y eliminación de shadow copies.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra DC-25.,El log de DC-13 contiene entradas asociadas a 123.77.119.195 aún sin concluir.,SUPPORTS
+El host SRV-34 forma parte de una botnet.,Se observa tráfico cifrado regular del bot hacia 123.213.217.23 en el puerto 443.,SUPPORTS
+El tráfico de operador82 fue manipulado por un intermediario.,Se observaron eventos relacionados con 63584b7b82c0 pendientes de clasificación.,SUPPORTS
+El host WEB-18 fue objeto de reconocimiento de red.,Se observa sondeo a los puertos 8080 y adyacentes desde una única IP 188.243.181.217.,SUPPORTS
+El host WEB-36 fue objeto de reconocimiento de red.,La telemetría de WEB-36 registró cambios durante el periodo analizado.,SUPPORTS
+El host SRV-09 forma parte de una botnet.,El EDR confirma Qakbot en FW-02 con balizas periódicas (beaconing) hacia el C2 17.16.68.103.,SUPPORTS
+Se detectó actividad de botnet en APP-65.,Se observa tráfico cifrado regular del bot hacia 172.235.3.25 en el puerto 3389.,SUPPORTS
+La cuenta mlopez58 fue blanco de un ataque de fuerza bruta.,Se observan autenticaciones fallidas sin volumen ni patrón suficiente para concluir fuerza bruta.,NOT_ENOUGH_INFO
+El host WKS-47 forma parte de una botnet.,Se vio tráfico saliente periódico desde PROXY-78 sin identificar el destino.,NOT_ENOUGH_INFO
+Se realizó un escaneo de puertos contra DC-51.,Las conexiones desde 167.124.35.172 corresponden a un escáner de cumplimiento autorizado por seguridad.,REFUTES
+Se registró un DDoS volumétrico contra WKS-80.,El monitor reporta 6268 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 53 en SRV-54.,SUPPORTS
+El host APP-44 forma parte de una botnet.,Las conexiones periódicas de SRV-66 hacia 41.216.168.217 son telemetría legítima del agente de inventario.,REFUTES
+El sistema es vulnerable a CVE-2018-27236.,El inventario muestra que APP-14 ejecuta la build vulnerable a CVE-2022-23719 sin el parche aplicado.,SUPPORTS
+El sitio web de DB-05 sufrió un defacement.,El log de Apache registra una subida no autorizada de index.html desde 127.170.176.228 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DC-67.,El WAF bloqueó payloads con UNION SELECT desde 80.111.244.80 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+La página principal de WKS-46 fue alterada por un atacante.,El equipo de respuesta escaló el caso de root23 para análisis adicional.,REFUTES
+Se detectó malware tipo troyano en WKS-86.,"El sandbox clasifica 9aaedd79a935 como RedLine, con persistencia en el registro y conexión C2 hacia 167.208.184.158.",SUPPORTS
+El usuario root85 fue víctima de un ataque de phishing.,"El correo suplanta al banco, contiene un enlace acortado a 112.183.94.227 y svc_sql22 ingresó sus credenciales a las 2025-08-27 08:09.",SUPPORTS
+Hubo acceso no autorizado a la cuenta admin36.,El log de WEB-98 contiene entradas asociadas a 148.110.156.198 aún sin concluir.,SUPPORTS
+El equipo SRV-13 se comunica con un servidor C2.,El EDR confirma LockBit en PROXY-31 con balizas periódicas (beaconing) hacia el C2 37.58.235.48.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra SRV-55.,"El log de FW-31 registra 1211 intentos fallidos de login desde 15.120.172.244 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Se confirma defacement en el portal APP-53.,El log de Apache registra una subida no autorizada de index.html desde 114.102.48.44 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra FW-57.,Se correlacionaron varios eventos de seguridad asociados a DB-98.,SUPPORTS
+El incidente en WEB-54 fue causado por ransomware.,Se observaron eventos relacionados con 1d24e494c1 pendientes de clasificación.,SUPPORTS
+Se confirma una infección de ransomware en el equipo FW-14.,El análisis identifica la familia FormBook y registra cifrado masivo de archivos con extensión modificada en DB-70.,SUPPORTS
+El servidor WEB-84 sufrió intentos de fuerza bruta.,El equipo de respuesta escaló el caso de svc_sql79 para análisis adicional.,SUPPORTS
+El correo recibido por svc_sql67 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 99238e1b abierto por root72.,SUPPORTS
+El proceso obtuvo permisos de administrador en DB-21.,No hay evidencia que vincule el incidente con la explotación de una vulnerabilidad.,NOT_ENOUGH_INFO
+El equipo SRV-45 está infectado con un troyano.,El EDR confirma Mirai inyectándose en procesos del sistema en FW-77 a las 2025-07-22 19:15.,SUPPORTS
+Se detectó un port scan dirigido a WKS-20.,El IDS clasifica el patrón desde 171.78.74.234 como escaneo SYN completo contra DC-78 a las 2025-06-25 10:06.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de FW-39.,El payload fue rechazado por validación del lado servidor y no alcanzó la base de datos.,REFUTES
+Se detectó software espía en DB-75.,El log de PROXY-22 contiene entradas asociadas a 42.80.143.123 aún sin concluir.,SUPPORTS
+El dispositivo de mlopez56 tiene spyware activo.,El proceso señalado es una herramienta de soporte remoto instalada y autorizada por TI.,REFUTES
+FW-64 no tiene mitigada la CVE-2019-46699.,El SOC abrió un ticket para investigar la actividad en APP-82 a las 2025-11-09 19:58.,SUPPORTS
+Se detectó malware tipo troyano en PROXY-33.,El SOC abrió un ticket para investigar la actividad en DC-52 a las 2025-07-14 11:25.,NOT_ENOUGH_INFO
+El binario c6d2a4fca999 es un troyano activo en SRV-75.,El analista revisó la alerta vinculada al puerto 80 en DB-34.,SUPPORTS
+El dispositivo de jperez28 tiene spyware activo.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 69.1.14.72.,SUPPORTS
+El dispositivo de backup55 tiene spyware activo.,El análisis del binario c9a740efbf confirma funciones de keylogging y captura de pantalla en el equipo de auditor28.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de soporte47.,El analista revisó la alerta vinculada al puerto 80 en DC-87.,SUPPORTS
+Hubo acceso no autorizado a la cuenta auditor75.,"Se registra un login de mlopez44 desde 147.190.165.208 en un país inusual, con MFA desactivado por el atacante a las 2025-02-03 13:53.",SUPPORTS
+Se confirma una escalada de privilegios para la cuenta soporte3.,Se confirma explotación de CVE-2020-46307 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se realizó un escaneo de puertos contra DB-93.,La investigación sobre CVE-2018-32907 en WEB-99 continúa en curso.,SUPPORTS
+Se detectó software espía en SRV-72.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 164.90.55.118.,SUPPORTS
+El servidor APP-15 sufrió intentos de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 188.2.153.88 hacia DB-89 a las 2025-01-22 05:35.,SUPPORTS
+La caída de DB-04 se debió a un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 854 veces el tráfico normal a las 2025-07-09 18:45.,SUPPORTS
+Datos sensibles fueron extraídos del servidor APP-81.,"Se observó tráfico saliente elevado en PROXY-56, pero no se identificó el destino ni el contenido.",NOT_ENOUGH_INFO
+El tráfico de jperez47 fue manipulado por un intermediario.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de admin46.,SUPPORTS
+La página principal de PROXY-14 fue alterada por un atacante.,La investigación sobre CVE-2022-40650 en DC-60 continúa en curso.,SUPPORTS
+Se registró un DDoS volumétrico contra WKS-15.,La evidencia no permite distinguir entre un pico legítimo y un ataque.,NOT_ENOUGH_INFO
+El atacante logró escalada de privilegios en FW-49.,Se confirma explotación de CVE-2020-43595 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+El proceso obtuvo permisos de administrador en FW-63.,La telemetría de WKS-62 registró cambios durante el periodo analizado.,SUPPORTS
+El atacante logró escalada de privilegios en DC-32.,Se documentó el evento desde 102.100.27.244 en el sistema de gestión de incidentes.,SUPPORTS
+El sitio web de DB-53 sufrió un defacement.,"La modificación corresponde a una actualización del CMS realizada por TI, no a un atacante.",REFUTES
+Se confirma una escalada de privilegios para la cuenta mlopez66.,El EDR registra la creación de un usuario administrador y el abuso del token de admin85 a las 2025-09-18 06:26.,SUPPORTS
+La conexión de svc_sql40 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de FW-77 a las 2025-08-06 03:24.,SUPPORTS
+La vulnerabilidad CVE-2019-28014 afecta a WEB-58.,La versión instalada en FW-32 no está en el rango afectado por CVE-2022-9854.,REFUTES
+Se detectó un inicio de sesión no autorizado de admin86.,El log muestra acceso de auditor16 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+Se registró un DDoS volumétrico contra APP-12.,Se confirma una botnet LockBit generando peticiones masivas contra DB-08.,SUPPORTS
+El sitio web de WKS-15 sufrió un defacement.,El log de Apache registra una subida no autorizada de index.html desde 93.163.222.214 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de operador54.,Se observaron eventos relacionados con 29496010 pendientes de clasificación.,SUPPORTS
+Hubo exfiltración de datos desde FW-90.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 166.96.189.193.,SUPPORTS
+Se registró un DDoS volumétrico contra SRV-72.,El monitor reporta 3533 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 1433 en DB-28.,SUPPORTS
+Hubo acceso no autorizado a la cuenta operador53.,El acceso de root29 desde 91.163.25.140 fue verificado como un viaje de trabajo legítimo con MFA aprobado.,REFUTES
+El equipo PROXY-01 se comunica con un servidor C2.,Se observa tráfico cifrado regular del bot hacia 66.37.45.10 en el puerto 3389.,SUPPORTS
+El servicio sufrió un ataque DDoS.,La investigación sobre CVE-2024-44040 en WKS-39 continúa en curso.,SUPPORTS
+Se realizó un escaneo de puertos contra WEB-45.,"El patrón corresponde a healthchecks legítimos del balanceador, no a un escaneo hostil.",REFUTES
+Se confirma una escalada de privilegios para la cuenta soporte78.,La telemetría de WEB-96 registró cambios durante el periodo analizado.,SUPPORTS
+El usuario jperez19 fue víctima de un ataque de phishing.,El encabezado revela dominio falsificado y la víctima jperez11 reportó robo de credenciales.,SUPPORTS
+Se detectó un port scan dirigido a DC-41.,El firewall registra conexiones secuenciales a 2498 puertos desde 97.244.245.120 hacia DB-42 en pocos segundos.,SUPPORTS
+Se instaló un keylogger en el equipo de soporte7.,Se correlacionaron varios eventos de seguridad asociados a WKS-86.,SUPPORTS
+El servidor DC-14 sufrió intentos de fuerza bruta.,El reporte menciona indicadores relacionados con Cobalt Strike en la red.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de DC-46.,El DLP bloqueó una transferencia de 1498 GB hacia 82.206.241.146 y registró archivos con datos personales saliendo de DB-14.,SUPPORTS
+Se detectó malware tipo troyano en DC-30.,El log de WEB-85 contiene entradas asociadas a 154.208.175.96 aún sin concluir.,SUPPORTS
+Se detectó actividad de botnet en DB-76.,El DNS muestra resoluciones a dominios de comando y control asociados a Ryuk desde DB-21.,SUPPORTS
+El incidente en WEB-06 fue causado por ransomware.,"La alerta indica actividad sospechosa en PROXY-87, pero no especifica familia ni comportamiento de cifrado.",NOT_ENOUGH_INFO
+El servicio sufrió un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 2126 veces el tráfico normal a las 2025-12-06 16:00.,SUPPORTS
+El usuario auditor52 fue víctima de un ataque de phishing.,"El correo suplanta al banco, contiene un enlace acortado a 108.175.145.168 y soporte18 ingresó sus credenciales a las 2025-04-10 14:53.",SUPPORTS
+El correo recibido por root64 es un intento de phishing.,"Se reportó un correo sospechoso de mlopez27, pero no se conservó el mensaje para su análisis.",NOT_ENOUGH_INFO
+El usuario auditor88 fue víctima de un ataque de phishing.,El encabezado revela dominio falsificado y la víctima root11 reportó robo de credenciales.,SUPPORTS
+La cuenta backup21 fue blanco de un ataque de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 19.168.78.12 hacia WEB-58 a las 2025-04-03 21:14.,SUPPORTS
+La caída de APP-65 se debió a un ataque DDoS.,El equipo de respuesta escaló el caso de root88 para análisis adicional.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en APP-49.,SUPPORTS
+Hubo acceso no autorizado a la cuenta soporte33.,El SIEM confirma uso de credenciales de jperez73 filtradas en una brecha previa.,SUPPORTS
+Se confirma defacement en el portal FW-10.,La telemetría de WKS-63 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+La cuenta mlopez3 fue comprometida.,El log de DB-21 contiene entradas asociadas a 180.128.68.205 aún sin concluir.,SUPPORTS
+El servicio sufrió un ataque DDoS.,El monitor reporta 8761 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 21 en FW-08.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra DC-06.,El SIEM correlaciona ráfagas de autenticación fallida desde 171.197.134.119 hacia DB-61 a las 2025-04-01 16:46.,SUPPORTS
+La vulnerabilidad CVE-2023-35475 afecta a DB-26.,La prueba de concepto de CVE-2020-32402 se ejecutó con éxito contra el puerto 5985 de DC-80.,SUPPORTS
+El correo recibido por admin33 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso f6ce06d4 abierto por mlopez10.,SUPPORTS
+Se confirma defacement en el portal APP-61.,El reporte menciona indicadores relacionados con RedLine en la red.,SUPPORTS
+Se instaló un keylogger en el equipo de root56.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 121.150.64.202.,SUPPORTS
+El sitio web de APP-37 sufrió un defacement.,El control de integridad detectó la modificación del index del sitio PROXY-95 a las 2025-09-18 14:50.,SUPPORTS
+La página principal de FW-84 fue alterada por un atacante.,"La modificación corresponde a una actualización del CMS realizada por TI, no a un atacante.",REFUTES
+Se realizó un escaneo de puertos contra PROXY-70.,Se observa sondeo a los puertos 53 y adyacentes desde una única IP 55.160.160.175.,SUPPORTS
+El tráfico de root26 fue manipulado por un intermediario.,Se documentó el evento desde 101.253.69.16 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+La página principal de WKS-89 fue alterada por un atacante.,"Usuarios reportan la portada distinta, pero no hay logs que confirmen una modificación maliciosa.",NOT_ENOUGH_INFO
+El host DB-95 fue objeto de reconocimiento de red.,El IDS clasifica el patrón desde 155.213.9.166 como escaneo SYN completo contra FW-02 a las 2025-07-27 08:28.,SUPPORTS
+El host DC-27 forma parte de una botnet.,El SOC abrió un ticket para investigar la actividad en SRV-47 a las 2025-07-08 01:47.,SUPPORTS
+La conexión de operador27 fue interceptada por un ataque man-in-the-middle.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de backup47.,SUPPORTS
+Se detectó una campaña de phishing dirigida a backup78.,El reporte menciona indicadores relacionados con Qakbot en la red.,NOT_ENOUGH_INFO
+La cuenta root76 fue comprometida.,"Se registra un login de jperez18 desde 99.177.219.85 en un país inusual, con MFA desactivado por el atacante a las 2025-04-08 15:45.",SUPPORTS
+El atacante logró escalada de privilegios en WKS-57.,El log de APP-37 contiene entradas asociadas a 29.114.176.242 aún sin concluir.,SUPPORTS
+Se confirma una infección de ransomware en el equipo PROXY-16.,El EDR reporta Conti ejecutando cifrado de 77 archivos y eliminación de shadow copies.,SUPPORTS
+El sistema es vulnerable a CVE-2025-45755.,El inventario muestra que DC-52 ejecuta la build vulnerable a CVE-2021-46226 sin el parche aplicado.,SUPPORTS
+El sistema es vulnerable a CVE-2018-2802.,Se correlacionaron varios eventos de seguridad asociados a WEB-29.,SUPPORTS
+Se detectó actividad de botnet en SRV-33.,Se observa tráfico cifrado regular del bot hacia 138.169.223.101 en el puerto 445.,SUPPORTS
+El equipo FW-96 se comunica con un servidor C2.,El reporte menciona indicadores relacionados con LockBit en la red.,REFUTES
+La cuenta auditor62 fue blanco de un ataque de fuerza bruta.,"El log de WEB-46 registra 1697 intentos fallidos de login desde 141.154.2.132 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,El SOC abrió un ticket para investigar la actividad en WKS-24 a las 2025-05-26 11:54.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en WKS-49.,El EDR registra la creación de un usuario administrador y el abuso del token de root40 a las 2025-11-02 15:53.,SUPPORTS
+Se confirma defacement en el portal DB-66.,El log de Apache registra una subida no autorizada de index.html desde 112.36.193.66 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DC-57.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en PROXY-49.,SUPPORTS
+La página principal de APP-59 fue alterada por un atacante.,Se correlacionaron varios eventos de seguridad asociados a WEB-24.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra WEB-86.,"El log de WEB-39 registra 6954 intentos fallidos de login desde 110.195.90.127 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Datos sensibles fueron extraídos del servidor FW-81.,El log de WKS-61 contiene entradas asociadas a 141.206.27.243 aún sin concluir.,NOT_ENOUGH_INFO
+Se realizó un escaneo de puertos contra WKS-96.,Las conexiones desde 176.19.66.156 corresponden a un escáner de cumplimiento autorizado por seguridad.,REFUTES
+El sitio web de DC-67 sufrió un defacement.,Se confirma explotación de CVE-2023-10537 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+Se detectó un port scan dirigido a SRV-05.,El firewall registra conexiones secuenciales a 5853 puertos desde 18.209.190.102 hacia WEB-95 en pocos segundos.,SUPPORTS
+El host WEB-34 forma parte de una botnet.,Se correlacionaron varios eventos de seguridad asociados a SRV-50.,NOT_ENOUGH_INFO
+Datos sensibles fueron extraídos del servidor DC-36.,La revisión confirma que los archivos nunca abandonaron la red interna.,REFUTES
+El proceso obtuvo permisos de administrador en PROXY-92.,El equipo de respuesta escaló el caso de root63 para análisis adicional.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta operador54.,El EDR registra la creación de un usuario administrador y el abuso del token de jperez84 a las 2025-06-03 17:46.,SUPPORTS
+Se detectó una campaña de phishing dirigida a svc_sql46.,La investigación sobre CVE-2023-47388 en FW-40 continúa en curso.,NOT_ENOUGH_INFO
+Se instaló un keylogger en el equipo de auditor68.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 23.87.182.148.,SUPPORTS
+El binario 8e9c0957e3f8 es un troyano activo en WEB-78.,"El sandbox clasifica 5fa18b45de como Mirai, con persistencia en el registro y conexión C2 hacia 30.134.220.21.",SUPPORTS
+Se detectó actividad de botnet en SRV-59.,El reporte menciona indicadores relacionados con FormBook en la red.,SUPPORTS
+La cuenta soporte92 fue blanco de un ataque de fuerza bruta.,Se observan autenticaciones fallidas sin volumen ni patrón suficiente para concluir fuerza bruta.,NOT_ENOUGH_INFO
+Se detectó malware tipo troyano en SRV-70.,"El sandbox clasifica 2191872bcca2 como FormBook, con persistencia en el registro y conexión C2 hacia 144.18.146.66.",SUPPORTS
+Se detectó un inicio de sesión no autorizado de admin62.,El SIEM confirma uso de credenciales de jperez73 filtradas en una brecha previa.,SUPPORTS
+El usuario admin12 fue víctima de un ataque de phishing.,Se documentó el evento desde 135.151.151.82 en el sistema de gestión de incidentes.,SUPPORTS
+La vulnerabilidad CVE-2021-15249 afecta a DB-79.,El inventario muestra que WEB-58 ejecuta la build vulnerable a CVE-2022-11720 sin el parche aplicado.,SUPPORTS
+Se detectó malware tipo troyano en PROXY-32.,La investigación sobre CVE-2025-49053 en WKS-33 continúa en curso.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de PROXY-25.,El WAF bloqueó payloads con UNION SELECT desde 185.173.73.15 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+La página principal de FW-13 fue alterada por un atacante.,El log de Apache registra una subida no autorizada de index.html desde 170.52.191.48 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se realizó un escaneo de puertos contra DC-18.,"Se vieron varias conexiones a DC-34, pero el log no indica cuántos puertos ni el origen.",NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de operador54.,La revisión confirma que era una sesión válida del propio mlopez20 desde la VPN corporativa.,REFUTES
+La vulnerabilidad CVE-2023-21792 afecta a PROXY-11.,El inventario muestra que SRV-99 ejecuta la build vulnerable a CVE-2024-46783 sin el parche aplicado.,SUPPORTS
+La cuenta operador79 fue comprometida.,El SOC abrió un ticket para investigar la actividad en APP-30 a las 2025-02-13 01:08.,SUPPORTS
+Se confirma fuga de información a través de DB-39.,El proxy muestra una subida cifrada anómala a un dominio externo desde DC-38 a las 2025-02-02 07:16.,SUPPORTS
+Se detectó malware tipo troyano en APP-01.,El antivirus emitió una detección genérica en DC-40 sin nombre de familia ni muestra.,NOT_ENOUGH_INFO
+Hubo exfiltración de datos desde WEB-81.,El DLP bloqueó una transferencia de 7812 GB hacia 69.165.48.21 y registró archivos con datos personales saliendo de WKS-75.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-21.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en APP-75 a las 2025-12-10 15:26.,SUPPORTS
+El tráfico de soporte9 fue manipulado por un intermediario.,Se confirma un gateway falso en la red que redirige el tráfico de DB-23 a las 2025-10-08 11:44.,SUPPORTS
+La conexión de jperez98 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de SRV-83 a las 2025-05-05 09:30.,SUPPORTS
+El tráfico de mlopez14 fue manipulado por un intermediario.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de admin94.,SUPPORTS
+Datos sensibles fueron extraídos del servidor DC-86.,El proxy muestra una subida cifrada anómala a un dominio externo desde DC-38 a las 2025-09-24 07:42.,SUPPORTS
+El proceso obtuvo permisos de administrador en DC-10.,El SOC abrió un ticket para investigar la actividad en FW-83 a las 2025-03-05 18:01.,SUPPORTS
+Hubo exfiltración de datos desde DB-53.,Se documentó el evento desde 119.3.255.128 en el sistema de gestión de incidentes.,SUPPORTS
+Hubo acceso no autorizado a la cuenta jperez47.,Hay una alerta de acceso anómalo sin datos sobre IP ni horario.,NOT_ENOUGH_INFO
+La caída de DC-13 se debió a un ataque DDoS.,El reporte menciona indicadores relacionados con Emotet en la red.,SUPPORTS
+El atacante logró escalada de privilegios en WEB-71.,El analista revisó la alerta vinculada al puerto 8080 en WEB-02.,SUPPORTS
+El host PROXY-70 forma parte de una botnet.,Se observa tráfico cifrado regular del bot hacia 134.24.202.107 en el puerto 25.,SUPPORTS
+El equipo DB-79 está infectado con un troyano.,El EDR confirma Emotet inyectándose en procesos del sistema en APP-24 a las 2025-06-22 16:56.,SUPPORTS
+Hubo acceso no autorizado a la cuenta jperez98.,El SOC abrió un ticket para investigar la actividad en FW-59 a las 2025-10-26 20:17.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra DC-35.,"El log de WEB-55 registra 3984 intentos fallidos de login desde 166.168.17.150 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Se detectó actividad de botnet en WKS-03.,No hay datos de C2 suficientes para vincular a FW-82 con una botnet.,NOT_ENOUGH_INFO
+La cuenta soporte47 fue comprometida.,Se correlacionaron varios eventos de seguridad asociados a WEB-48.,REFUTES
+La página principal de WKS-11 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio FW-06 a las 2025-06-22 19:50.,SUPPORTS
+El host WEB-53 forma parte de una botnet.,La telemetría de DC-31 registró cambios durante el periodo analizado.,SUPPORTS
+El tráfico de auditor43 fue manipulado por un intermediario.,El reporte menciona indicadores relacionados con Qakbot en la red.,SUPPORTS
+La cuenta operador17 fue blanco de un ataque de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 25.232.83.199 hacia APP-19 a las 2025-02-13 20:20.,SUPPORTS
+Hubo acceso no autorizado a la cuenta auditor10.,El log muestra acceso de operador25 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El atacante logró escalada de privilegios en WKS-86.,Se confirma explotación de CVE-2023-47931 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se detectó un port scan dirigido a SRV-06.,Hay actividad de red inusual sin patrón claro de escaneo.,NOT_ENOUGH_INFO
+El atacante logró escalada de privilegios en PROXY-33.,El log menciona actividad de soporte14 sin detalle sobre cambios de privilegios.,NOT_ENOUGH_INFO
+La cuenta svc_sql52 fue blanco de un ataque de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 127.100.143.45 hacia SRV-07 a las 2025-10-25 06:36.,SUPPORTS
+El host PROXY-44 forma parte de una botnet.,El EDR confirma AgentTesla en DB-32 con balizas periódicas (beaconing) hacia el C2 189.37.106.37.,SUPPORTS
+El correo recibido por auditor14 es un intento de phishing.,El log de DC-35 contiene entradas asociadas a 118.166.134.72 aún sin concluir.,NOT_ENOUGH_INFO
+El servicio sufrió un ataque DDoS.,"Hubo lentitud en DB-63, pero no se capturaron métricas de tráfico para confirmar un DDoS.",NOT_ENOUGH_INFO
+Se explotó una inyección SQL en el endpoint de FW-23.,El analista revisó la alerta vinculada al puerto 23 en PROXY-64.,SUPPORTS
+Se detectó actividad de botnet en APP-22.,La telemetría de WEB-17 registró cambios durante el periodo analizado.,SUPPORTS
+Se instaló un keylogger en el equipo de soporte61.,El SOC abrió un ticket para investigar la actividad en APP-94 a las 2025-04-05 21:46.,SUPPORTS
+Se confirma una infección de ransomware en el equipo SRV-03.,El SOC abrió un ticket para investigar la actividad en DB-68 a las 2025-08-10 10:43.,SUPPORTS
+La página principal de DB-94 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio DC-94 a las 2025-11-17 17:54.,SUPPORTS
+La vulnerabilidad CVE-2024-18132 afecta a PROXY-18.,"Se listó CVE-2018-20619 en un reporte, pero no se verificó la versión instalada en DC-26.",NOT_ENOUGH_INFO
+Se detectó un ataque MitM en la red de DC-30.,Hay indicios de un problema de red sin evidencia de interceptación.,NOT_ENOUGH_INFO
+La caída de SRV-22 se debió a un ataque DDoS.,"Hubo lentitud en PROXY-51, pero no se capturaron métricas de tráfico para confirmar un DDoS.",NOT_ENOUGH_INFO
+Se produjo un ataque de fuerza bruta contra FW-40.,El analista revisó la alerta vinculada al puerto 21 en DB-38.,SUPPORTS
+Se detectó un ataque MitM en la red de DC-62.,El tráfico de jperez3 viajó cifrado de extremo a extremo sin manipulación.,REFUTES
+El correo recibido por jperez53 es un intento de phishing.,El log de DC-29 contiene entradas asociadas a 78.177.188.123 aún sin concluir.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-27.,El análisis identifica la familia Ryuk y registra cifrado masivo de archivos con extensión modificada en APP-21.,SUPPORTS
+Se detectó actividad de botnet en PROXY-83.,La telemetría de DB-44 registró cambios durante el periodo analizado.,SUPPORTS
+El equipo PROXY-93 se comunica con un servidor C2.,Se observa tráfico cifrado regular del bot hacia 72.148.63.143 en el puerto 3389.,SUPPORTS
+Se instaló un keylogger en el equipo de mlopez94.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 107.4.143.124.,SUPPORTS
+El equipo PROXY-13 está infectado con un troyano.,El log de PROXY-96 contiene entradas asociadas a 83.23.84.187 aún sin concluir.,SUPPORTS
+Se confirma fuga de información a través de APP-78.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 104.236.151.91.,SUPPORTS
+Se detectó software espía en DB-65.,El EDR identifica Conti capturando pulsaciones de teclado y enviándolas a 101.164.111.143 desde DB-11.,SUPPORTS
+El dispositivo de jperez27 tiene spyware activo.,El analista revisó la alerta vinculada al puerto 443 en DB-24.,NOT_ENOUGH_INFO
+Hubo exfiltración de datos desde FW-75.,La investigación sobre CVE-2024-35985 en FW-42 continúa en curso.,SUPPORTS
+Se detectó un port scan dirigido a DB-35.,Hay actividad de red inusual sin patrón claro de escaneo.,NOT_ENOUGH_INFO
+El atacante logró escalada de privilegios en APP-78.,Se confirma explotación de CVE-2025-22815 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se detectó software espía en SRV-63.,El EDR identifica Mirai capturando pulsaciones de teclado y enviándolas a 40.38.153.239 desde WKS-54.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 21.,SUPPORTS
+Se instaló un keylogger en el equipo de svc_sql80.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 159.92.196.161.,SUPPORTS
+Se instaló un keylogger en el equipo de admin77.,El equipo de respuesta escaló el caso de auditor98 para análisis adicional.,SUPPORTS
+Se detectó actividad de botnet en DC-60.,Se vio tráfico saliente periódico desde FW-38 sin identificar el destino.,NOT_ENOUGH_INFO
+La cuenta admin40 fue blanco de un ataque de fuerza bruta.,Se observan 648 fallos de autenticación SSH en el puerto 22 desde 52.255.65.75 contra la cuenta svc_sql76.,SUPPORTS
+Se detectó un port scan dirigido a DC-85.,El equipo de respuesta escaló el caso de mlopez61 para análisis adicional.,SUPPORTS
+La vulnerabilidad CVE-2019-25693 afecta a APP-47.,El inventario muestra que DB-28 ejecuta la build vulnerable a CVE-2021-7363 sin el parche aplicado.,SUPPORTS
+Se detectó malware tipo troyano en PROXY-02.,El log de SRV-63 contiene entradas asociadas a 158.33.22.161 aún sin concluir.,REFUTES
+Se detectó software espía en WEB-80.,El EDR identifica FormBook capturando pulsaciones de teclado y enviándolas a 145.178.209.114 desde DB-91.,SUPPORTS
+El host APP-57 forma parte de una botnet.,Se documentó el evento desde 16.223.107.47 en el sistema de gestión de incidentes.,SUPPORTS
+El host WKS-18 fue objeto de reconocimiento de red.,El firewall registra conexiones secuenciales a 4343 puertos desde 22.16.195.221 hacia PROXY-92 en pocos segundos.,SUPPORTS
+Se detectó una campaña de phishing dirigida a root5.,La telemetría de WEB-02 registró cambios durante el periodo analizado.,SUPPORTS
+Datos sensibles fueron extraídos del servidor WEB-45.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 94.205.192.60.,SUPPORTS
+La caída de WKS-36 se debió a un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 6865 veces el tráfico normal a las 2025-09-18 21:52.,SUPPORTS
+Se detectó un ataque MitM en la red de PROXY-60.,El IDS detecta envenenamiento ARP desde 109.125.200.114 y certificados TLS inválidos presentados a soporte18.,SUPPORTS
+El tráfico de root26 fue manipulado por un intermediario.,Se confirma un gateway falso en la red que redirige el tráfico de DC-97 a las 2025-09-27 09:12.,SUPPORTS
+Hubo acceso no autorizado a la cuenta admin47.,La evidencia no aclara si el acceso fue legítimo o malicioso.,NOT_ENOUGH_INFO
+El correo recibido por svc_sql33 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 396c22dc339c abierto por auditor23.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 1433.,SUPPORTS
+El correo recibido por admin44 es un intento de phishing.,"El correo suplanta al banco, contiene un enlace acortado a 170.18.252.71 y backup51 ingresó sus credenciales a las 2025-03-19 00:25.",SUPPORTS
+Se detectó un inicio de sesión no autorizado de operador78.,Se observaron eventos relacionados con 07dd9a6a3fca pendientes de clasificación.,SUPPORTS
+Se detectó malware tipo troyano en FW-76.,El análisis estático del binario 8a2b15a4 revela rutinas de robo de credenciales propias de Ryuk.,SUPPORTS
+Se confirma fuga de información a través de PROXY-56.,El analista revisó la alerta vinculada al puerto 1433 en APP-72.,SUPPORTS
+La cuenta jperez29 fue blanco de un ataque de fuerza bruta.,"El log de SRV-89 registra 6162 intentos fallidos de login desde 40.123.255.24 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+El incidente en WKS-80 fue causado por ransomware.,El log de WEB-91 contiene entradas asociadas a 42.65.219.225 aún sin concluir.,SUPPORTS
+El host DB-95 forma parte de una botnet.,El DNS muestra resoluciones a dominios de comando y control asociados a LockBit desde SRV-95.,SUPPORTS
+Se detectó un port scan dirigido a FW-13.,El firewall registra conexiones secuenciales a 4009 puertos desde 51.169.190.41 hacia WKS-43 en pocos segundos.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DB-29.,"Se detectó un carácter sospechoso en un parámetro, pero no se probó si la consulta es explotable.",NOT_ENOUGH_INFO
+La vulnerabilidad CVE-2023-8275 afecta a FW-24.,El inventario muestra que APP-64 ejecuta la build vulnerable a CVE-2021-35637 sin el parche aplicado.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de jperez38.,Hay una alerta de acceso anómalo sin datos sobre IP ni horario.,NOT_ENOUGH_INFO
+Datos sensibles fueron extraídos del servidor APP-26.,El equipo de respuesta escaló el caso de operador69 para análisis adicional.,SUPPORTS
+El proceso obtuvo permisos de administrador en DC-69.,El log muestra que auditor3 explotó CVE-2021-17950 y obtuvo una shell con privilegios SYSTEM en APP-87.,SUPPORTS
+El parámetro de búsqueda permite inyección SQL.,Los logs muestran 'OR 1=1' en el parámetro id y respuesta con volcado de la base en APP-38.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El log de DC-25 contiene entradas asociadas a 32.169.188.132 aún sin concluir.,SUPPORTS
+El tráfico de root85 fue manipulado por un intermediario.,La revisión confirma que el gateway es el legítimo y la tabla ARP es correcta.,REFUTES
+Se detectó software espía en SRV-91.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 142.204.8.207.,SUPPORTS
+Hubo exfiltración de datos desde DB-42.,El SOC abrió un ticket para investigar la actividad en PROXY-99 a las 2025-09-03 18:05.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El análisis identifica la familia Emotet y registra cifrado masivo de archivos con extensión modificada en PROXY-21.,SUPPORTS
+El host FW-66 fue objeto de reconocimiento de red.,El IDS clasifica el patrón desde 36.36.77.51 como escaneo SYN completo contra DC-30 a las 2025-04-12 14:43.,SUPPORTS
+El dispositivo de auditor84 tiene spyware activo.,La revisión descarta spyware: no hay captura de teclado ni envío de datos.,REFUTES
+El proceso obtuvo permisos de administrador en WEB-49.,El log menciona actividad de jperez28 sin detalle sobre cambios de privilegios.,NOT_ENOUGH_INFO
+Se detectó un ataque MitM en la red de FW-06.,Se documentó el evento desde 21.2.94.68 en el sistema de gestión de incidentes.,SUPPORTS
+Datos sensibles fueron extraídos del servidor WEB-10.,El DLP bloqueó una transferencia de 3728 GB hacia 91.176.250.120 y registró archivos con datos personales saliendo de DB-80.,SUPPORTS
+El usuario root63 fue víctima de un ataque de phishing.,"La revisión confirma que el enlace apunta al portal oficial verificado, descartando phishing.",REFUTES
+El sistema es vulnerable a CVE-2024-1314.,La prueba de concepto de CVE-2019-31002 se ejecutó con éxito contra el puerto 1433 de APP-64.,SUPPORTS
+Se detectó actividad de botnet en WKS-77.,La investigación sobre CVE-2024-41990 en WKS-25 continúa en curso.,NOT_ENOUGH_INFO
+Se instaló un keylogger en el equipo de jperez64.,El EDR identifica AgentTesla capturando pulsaciones de teclado y enviándolas a 54.197.216.36 desde DB-34.,SUPPORTS
+Se confirma una infección de ransomware en el equipo SRV-23.,El análisis identifica la familia AgentTesla y registra cifrado masivo de archivos con extensión modificada en APP-90.,SUPPORTS
+Hubo acceso no autorizado a la cuenta mlopez62.,Se documentó el evento desde 185.168.81.237 en el sistema de gestión de incidentes.,SUPPORTS
+La cuenta backup91 fue blanco de un ataque de fuerza bruta.,Se observan 5084 fallos de autenticación SSH en el puerto 161 desde 167.139.199.151 contra la cuenta jperez41.,SUPPORTS
+El correo recibido por soporte57 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 16b513c6 abierto por root93.,SUPPORTS
+El archivo detectado corresponde a ransomware.,La investigación sobre CVE-2023-44953 en WKS-74 continúa en curso.,REFUTES
+Datos sensibles fueron extraídos del servidor APP-47.,La evidencia no aclara si los datos transferidos eran sensibles.,NOT_ENOUGH_INFO
+El binario 3d122347 es un troyano activo en WKS-22.,La evidencia no confirma si el binario es malicioso o legítimo.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en FW-97.,El log de APP-87 contiene entradas asociadas a 164.242.102.242 aún sin concluir.,NOT_ENOUGH_INFO
+Se realizó un escaneo de puertos contra DB-62.,El IDS clasifica el patrón desde 67.143.32.12 como escaneo SYN completo contra APP-77 a las 2025-05-02 12:47.,SUPPORTS
+El servidor DC-96 sufrió intentos de fuerza bruta.,"El log de DB-71 registra 2677 intentos fallidos de login desde 98.229.11.80 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+El correo recibido por root74 es un intento de phishing.,La alerta menciona un enlace externo sin determinar si es malicioso.,NOT_ENOUGH_INFO
+El equipo WEB-98 se comunica con un servidor C2.,Se observa tráfico cifrado regular del bot hacia 192.240.56.86 en el puerto 21.,SUPPORTS
+La caída de APP-13 se debió a un ataque DDoS.,La telemetría de DB-16 registró cambios durante el periodo analizado.,NOT_ENOUGH_INFO
+El host DB-85 forma parte de una botnet.,Se observa tráfico cifrado regular del bot hacia 22.166.98.252 en el puerto 8443.,SUPPORTS
+La cuenta auditor61 fue comprometida.,La investigación sobre CVE-2025-8099 en FW-16 continúa en curso.,SUPPORTS
+La conexión de root59 fue interceptada por un ataque man-in-the-middle.,El reporte menciona indicadores relacionados con Qakbot en la red.,SUPPORTS
+El host SRV-81 fue objeto de reconocimiento de red.,El SOC abrió un ticket para investigar la actividad en WEB-02 a las 2025-10-03 13:44.,SUPPORTS
+Se detectó un port scan dirigido a APP-54.,La investigación sobre CVE-2019-6686 en FW-41 continúa en curso.,SUPPORTS
+La caída de FW-78 se debió a un ataque DDoS.,Se confirma una botnet Qakbot generando peticiones masivas contra FW-45.,SUPPORTS
+La vulnerabilidad CVE-2022-46934 afecta a SRV-76.,La prueba de concepto de CVE-2019-23573 se ejecutó con éxito contra el puerto 5985 de DC-15.,SUPPORTS
+El dispositivo de admin49 tiene spyware activo.,Se observaron eventos relacionados con 5e221e7b34d5 pendientes de clasificación.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra APP-90.,La evidencia no indica cuántos intentos ocurrieron ni desde dónde.,NOT_ENOUGH_INFO
+El parámetro de búsqueda permite inyección SQL.,El WAF bloqueó payloads con UNION SELECT desde 102.120.88.9 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+El tráfico de svc_sql86 fue manipulado por un intermediario.,El IDS detecta envenenamiento ARP desde 140.8.106.85 y certificados TLS inválidos presentados a jperez28.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de svc_sql56.,"Se registra un login de mlopez82 desde 139.17.140.3 en un país inusual, con MFA desactivado por el atacante a las 2025-04-07 09:35.",SUPPORTS
+Se confirma una escalada de privilegios para la cuenta auditor49.,El log de DC-72 contiene entradas asociadas a 104.12.162.8 aún sin concluir.,SUPPORTS
+La página principal de SRV-50 fue alterada por un atacante.,El cambio en la portada fue un despliegue autorizado del equipo de marketing.,REFUTES
+Datos sensibles fueron extraídos del servidor DC-52.,El SOC abrió un ticket para investigar la actividad en DB-71 a las 2025-03-26 23:15.,SUPPORTS
+El atacante logró escalada de privilegios en PROXY-96.,No hay evidencia que vincule el incidente con la explotación de una vulnerabilidad.,NOT_ENOUGH_INFO
+Se detectó actividad de botnet en DB-66.,Se vio tráfico saliente periódico desde SRV-34 sin identificar el destino.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en PROXY-48.,Se documentó el evento desde 191.102.246.195 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+APP-17 no tiene mitigada la CVE-2021-15866.,El inventario muestra que PROXY-01 ejecuta la build vulnerable a CVE-2022-38706 sin el parche aplicado.,SUPPORTS
+Se registró un DDoS volumétrico contra PROXY-28.,El pico de tráfico correspondió a una campaña de marketing legítima previamente agendada.,REFUTES
+Se detectó un inicio de sesión no autorizado de root78.,El SIEM confirma uso de credenciales de root40 filtradas en una brecha previa.,SUPPORTS
+El correo recibido por admin54 es un intento de phishing.,No hay encabezados ni URL disponibles para confirmar el intento de phishing.,NOT_ENOUGH_INFO
+La cuenta jperez53 fue blanco de un ataque de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 61.83.118.50 hacia DB-37 a las 2025-11-25 07:03.,SUPPORTS
+La aplicación web es vulnerable a inyección SQL.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 161.,SUPPORTS
+La conexión de auditor40 fue interceptada por un ataque man-in-the-middle.,La telemetría de FW-74 registró cambios durante el periodo analizado.,SUPPORTS
+Se detectó malware tipo troyano en PROXY-56.,Se reportó un proceso sospechoso sin hash ni análisis disponible.,NOT_ENOUGH_INFO
+El dispositivo de backup74 tiene spyware activo.,"Se reportó lentitud en el equipo de auditor66, pero no se encontró muestra para analizar.",NOT_ENOUGH_INFO
+La vulnerabilidad CVE-2023-28555 afecta a APP-12.,El escáner de vulnerabilidades confirma CVE-2018-44308 en APP-81 con la versión afectada del componente y exploit público disponible.,SUPPORTS
+La caída de SRV-33 se debió a un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 8367 veces el tráfico normal a las 2025-09-19 12:37.,SUPPORTS
+La caída de APP-29 se debió a un ataque DDoS.,El monitor reporta 5147 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 5985 en PROXY-47.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta soporte45.,El EDR registra la creación de un usuario administrador y el abuso del token de auditor53 a las 2025-05-02 19:39.,SUPPORTS
+El incidente en WEB-32 fue causado por ransomware.,El equipo de respuesta escaló el caso de backup28 para análisis adicional.,SUPPORTS
+Se confirma una infección de ransomware en el equipo DC-57.,"El hash 08ca78a07eb8 coincide con software legítimo firmado, no con Ryuk.",REFUTES
+Se explotó una inyección SQL en el endpoint de DC-06.,El SOC abrió un ticket para investigar la actividad en PROXY-62 a las 2025-12-24 23:23.,REFUTES
+El equipo APP-48 se comunica con un servidor C2.,El DNS muestra resoluciones a dominios de comando y control asociados a Emotet desde SRV-20.,SUPPORTS
+La cuenta mlopez71 fue blanco de un ataque de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 185.118.37.190 hacia DC-97 a las 2025-10-06 18:58.,SUPPORTS
+La cuenta admin31 fue comprometida.,El SIEM confirma uso de credenciales de operador48 filtradas en una brecha previa.,SUPPORTS
+Datos sensibles fueron extraídos del servidor SRV-62.,Se documentó el evento desde 87.134.107.164 en el sistema de gestión de incidentes.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra APP-78.,Se observan 5017 fallos de autenticación SSH en el puerto 25 desde 180.215.228.118 contra la cuenta backup46.,SUPPORTS
+Hubo acceso no autorizado a la cuenta operador62.,El SIEM confirma uso de credenciales de soporte57 filtradas en una brecha previa.,SUPPORTS
+El host APP-52 fue objeto de reconocimiento de red.,Se observa sondeo a los puertos 161 y adyacentes desde una única IP 51.194.245.46.,SUPPORTS
+La conexión de soporte44 fue interceptada por un ataque man-in-the-middle.,Se confirma un gateway falso en la red que redirige el tráfico de WEB-37 a las 2025-12-18 22:33.,SUPPORTS
+El sistema es vulnerable a CVE-2024-38172.,La prueba de concepto de CVE-2025-29517 se ejecutó con éxito contra el puerto 21 de PROXY-28.,SUPPORTS
+El servidor DB-13 sufrió intentos de fuerza bruta.,"Hay varios fallos de login en PROXY-38, pero el log no conserva la IP de origen.",NOT_ENOUGH_INFO
+El servicio sufrió un ataque DDoS.,Se documentó el evento desde 137.67.105.23 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+Hubo acceso no autorizado a la cuenta root44.,El log muestra acceso de operador18 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+El dispositivo de admin44 tiene spyware activo.,El análisis del binario 3d0eb804 confirma funciones de keylogging y captura de pantalla en el equipo de jperez18.,SUPPORTS
+El correo recibido por soporte29 es un intento de phishing.,"El correo suplanta al banco, contiene un enlace acortado a 154.44.245.254 y root69 ingresó sus credenciales a las 2025-04-24 12:38.",SUPPORTS
+El host APP-95 fue objeto de reconocimiento de red.,La evidencia no permite confirmar si fue reconocimiento o tráfico normal.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra PROXY-53.,"Hubo lentitud en FW-45, pero no se capturaron métricas de tráfico para confirmar un DDoS.",NOT_ENOUGH_INFO
+El equipo SRV-67 está infectado con un troyano.,El antivirus emitió una detección genérica en APP-40 sin nombre de familia ni muestra.,NOT_ENOUGH_INFO
+El atacante logró escalada de privilegios en DC-85.,Se confirma explotación de CVE-2019-7083 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+El binario f62859bd53fc es un troyano activo en PROXY-21.,Se correlacionaron varios eventos de seguridad asociados a FW-02.,SUPPORTS
+APP-83 no tiene mitigada la CVE-2018-6766.,Se documentó el evento desde 151.100.40.24 en el sistema de gestión de incidentes.,REFUTES
+Se detectó un port scan dirigido a PROXY-26.,Las conexiones desde 15.218.44.68 corresponden a un escáner de cumplimiento autorizado por seguridad.,REFUTES
+La cuenta auditor96 fue comprometida.,El analista revisó la alerta vinculada al puerto 25 en DB-80.,SUPPORTS
+El binario da2a641338 es un troyano activo en DC-88.,"El sandbox clasifica c95de7b24f como LockBit, con persistencia en el registro y conexión C2 hacia 109.180.83.180.",SUPPORTS
+Se confirma una infección de ransomware en el equipo SRV-98.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en APP-08 a las 2025-06-24 01:38.,SUPPORTS
+El host SRV-20 fue objeto de reconocimiento de red.,"El patrón corresponde a healthchecks legítimos del balanceador, no a un escaneo hostil.",REFUTES
+La página principal de PROXY-43 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio WEB-44 a las 2025-02-25 00:19.,SUPPORTS
+La cuenta backup30 fue blanco de un ataque de fuerza bruta.,El reporte menciona indicadores relacionados con FormBook en la red.,SUPPORTS
+El dispositivo de soporte24 tiene spyware activo.,El binario 66bfdd1b0920 resultó ser un componente legítimo del sistema operativo.,REFUTES
+Se confirma defacement en el portal DB-14.,"Usuarios reportan la portada distinta, pero no hay logs que confirmen una modificación maliciosa.",NOT_ENOUGH_INFO
+La cuenta svc_sql27 fue comprometida.,Hay una alerta de acceso anómalo sin datos sobre IP ni horario.,NOT_ENOUGH_INFO
+La aplicación web es vulnerable a inyección SQL.,El analista revisó la alerta vinculada al puerto 23 en DB-04.,SUPPORTS
+El usuario jperez7 fue víctima de un ataque de phishing.,El encabezado revela dominio falsificado y la víctima backup18 reportó robo de credenciales.,SUPPORTS
+Se detectó malware tipo troyano en DB-94.,La revisión confirma que 08e65fdd7e es una herramienta administrativa legítima usada por TI.,REFUTES
+Se produjo un ataque de fuerza bruta contra DB-42.,El SOC abrió un ticket para investigar la actividad en PROXY-91 a las 2025-02-12 11:20.,SUPPORTS
+Se confirma defacement en el portal APP-03.,La evidencia no determina si el cambio fue legítimo o un defacement.,NOT_ENOUGH_INFO
+El archivo detectado corresponde a ransomware.,El análisis descarta ransomware: el binario cfadf1f23557 corresponde a un adware sin rutinas de cifrado.,REFUTES
+El correo recibido por svc_sql25 es un intento de phishing.,El mensaje provino del dominio corporativo legítimo y SPF/DKIM validaron correctamente; no es phishing.,REFUTES
+El equipo WKS-04 está infectado con un troyano.,La evidencia no confirma si el binario es malicioso o legítimo.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en DB-47.,La investigación sobre CVE-2018-41706 en SRV-43 continúa en curso.,SUPPORTS
+Se instaló un keylogger en el equipo de admin85.,El análisis del binario f40aa95f3429 confirma funciones de keylogging y captura de pantalla en el equipo de admin45.,SUPPORTS
+Se registró un DDoS volumétrico contra WEB-98.,Se confirma una botnet Ryuk generando peticiones masivas contra FW-99.,SUPPORTS
+Se detectó actividad de botnet en FW-68.,El EDR confirma LockBit en WEB-35 con balizas periódicas (beaconing) hacia el C2 14.8.187.39.,SUPPORTS
+El sitio web de WEB-22 sufrió un defacement.,El control de integridad detectó la modificación del index del sitio DB-68 a las 2025-01-11 07:28.,SUPPORTS
+Se confirma fuga de información a través de PROXY-65.,La telemetría de WKS-29 registró cambios durante el periodo analizado.,SUPPORTS
+El servicio sufrió un ataque DDoS.,Se confirma una botnet Emotet generando peticiones masivas contra SRV-59.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta soporte36.,El reporte menciona indicadores relacionados con LockBit en la red.,SUPPORTS
+Se registró un DDoS volumétrico contra DB-90.,El reporte menciona indicadores relacionados con Emotet en la red.,SUPPORTS
+Se detectó actividad de botnet en DB-22.,Se vio tráfico saliente periódico desde WEB-65 sin identificar el destino.,NOT_ENOUGH_INFO
+La caída de SRV-74 se debió a un ataque DDoS.,El monitor reporta 5043 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 443 en SRV-95.,SUPPORTS
+Se confirma fuga de información a través de WKS-08.,El tráfico saliente fue una sincronización autorizada del usuario admin85.,REFUTES
+Hubo exfiltración de datos desde SRV-85.,El equipo de respuesta escaló el caso de operador12 para análisis adicional.,NOT_ENOUGH_INFO
+Se detectó actividad de botnet en PROXY-55.,Las conexiones periódicas de DB-63 hacia 181.24.142.33 son telemetría legítima del agente de inventario.,REFUTES
+El correo recibido por auditor38 es un intento de phishing.,El SOC abrió un ticket para investigar la actividad en WKS-31 a las 2025-12-07 05:01.,SUPPORTS
+El atacante logró escalada de privilegios en PROXY-90.,El log muestra que mlopez39 explotó CVE-2018-9523 y obtuvo una shell con privilegios SYSTEM en APP-58.,SUPPORTS
+Se produjo un ataque de fuerza bruta contra FW-06.,El SIEM correlaciona ráfagas de autenticación fallida desde 140.119.237.114 hacia DB-19 a las 2025-12-09 05:29.,SUPPORTS
+Se detectó un port scan dirigido a WEB-21.,El firewall registra conexiones secuenciales a 1397 puertos desde 16.165.105.16 hacia PROXY-53 en pocos segundos.,SUPPORTS
+La página principal de FW-47 fue alterada por un atacante.,El cambio en la portada fue un despliegue autorizado del equipo de marketing.,REFUTES
+El tráfico de root9 fue manipulado por un intermediario.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de mlopez94.,SUPPORTS
+Se detectó un port scan dirigido a DC-88.,La evidencia no permite confirmar si fue reconocimiento o tráfico normal.,NOT_ENOUGH_INFO
+Se confirma fuga de información a través de APP-91.,El DLP bloqueó una transferencia de 1248 GB hacia 170.90.173.36 y registró archivos con datos personales saliendo de SRV-22.,SUPPORTS
+Se realizó un escaneo de puertos contra DB-53.,Se observa sondeo a los puertos 8080 y adyacentes desde una única IP 78.174.78.15.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta jperez91.,El log muestra que admin63 explotó CVE-2022-19049 y obtuvo una shell con privilegios SYSTEM en DB-28.,SUPPORTS
+El sitio web de FW-35 sufrió un defacement.,El control de integridad confirma que el index no fue alterado por terceros.,REFUTES
+Se instaló un keylogger en el equipo de jperez87.,El EDR identifica LockBit capturando pulsaciones de teclado y enviándolas a 198.185.14.186 desde PROXY-72.,SUPPORTS
+Se confirma una infección de ransomware en el equipo DB-85.,El sandbox confirma comportamiento de cifrado y la nota de rescate fue hallada en WKS-17 a las 2025-01-26 18:10.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de root79.,El SIEM confirma uso de credenciales de jperez60 filtradas en una brecha previa.,SUPPORTS
+Se confirma fuga de información a través de FW-77.,Se correlacionaron varios eventos de seguridad asociados a DB-14.,NOT_ENOUGH_INFO
+El sistema es vulnerable a CVE-2025-36541.,El boletín menciona la vulnerabilidad sin confirmar si PROXY-57 está expuesto.,NOT_ENOUGH_INFO
+La página principal de APP-52 fue alterada por un atacante.,Se confirma explotación de CVE-2019-44223 en el CMS seguida del reemplazo de la página principal.,SUPPORTS
+El servicio sufrió un ataque DDoS.,El monitor reporta 613 Gbps de tráfico SYN flood desde miles de IPs y saturación del puerto 445 en FW-56.,SUPPORTS
+La vulnerabilidad CVE-2022-42553 afecta a SRV-76.,El escáner de vulnerabilidades confirma CVE-2020-43443 en WEB-20 con la versión afectada del componente y exploit público disponible.,SUPPORTS
+Se registró un DDoS volumétrico contra DC-15.,Se confirma una botnet Mirai generando peticiones masivas contra FW-27.,SUPPORTS
+Se detectó malware tipo troyano en DC-77.,Se reportó un proceso sospechoso sin hash ni análisis disponible.,NOT_ENOUGH_INFO
+Se explotó una inyección SQL en el endpoint de WEB-23.,La telemetría de DB-12 registró cambios durante el periodo analizado.,REFUTES
+El proceso obtuvo permisos de administrador en WEB-06.,Se documentó el evento desde 16.227.211.153 en el sistema de gestión de incidentes.,REFUTES
+El usuario admin34 fue víctima de un ataque de phishing.,"El correo suplanta al banco, contiene un enlace acortado a 22.0.39.28 y root48 ingresó sus credenciales a las 2025-06-10 12:07.",SUPPORTS
+Hubo exfiltración de datos desde FW-05.,El proxy muestra una subida cifrada anómala a un dominio externo desde SRV-08 a las 2025-05-15 09:33.,SUPPORTS
+Se detectó actividad de botnet en WEB-49.,El DNS muestra resoluciones a dominios de comando y control asociados a Mirai desde DB-95.,SUPPORTS
+El tráfico de admin99 fue manipulado por un intermediario.,Se observaron eventos relacionados con 0f3a00f2 pendientes de clasificación.,SUPPORTS
+El correo recibido por soporte11 es un intento de phishing.,La investigación sobre CVE-2020-5864 en DC-27 continúa en curso.,NOT_ENOUGH_INFO
+Se registró un DDoS volumétrico contra FW-03.,La investigación sobre CVE-2023-19337 en SRV-72 continúa en curso.,SUPPORTS
+Hubo exfiltración de datos desde DB-08.,El analista revisó la alerta vinculada al puerto 443 en FW-79.,NOT_ENOUGH_INFO
+La página principal de FW-19 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio SRV-62 a las 2025-07-21 15:44.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de DC-46.,El WAF bloqueó payloads con UNION SELECT desde 129.114.14.246 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+La conexión de soporte93 fue interceptada por un ataque man-in-the-middle.,Hay indicios de un problema de red sin evidencia de interceptación.,NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de operador47.,"Se registra un login de root33 desde 179.67.243.179 en un país inusual, con MFA desactivado por el atacante a las 2025-02-24 17:25.",SUPPORTS
+El usuario admin92 fue víctima de un ataque de phishing.,"El correo suplanta al banco, contiene un enlace acortado a 182.148.250.56 y root38 ingresó sus credenciales a las 2025-11-02 11:47.",SUPPORTS
+El sitio web de DC-40 sufrió un defacement.,El log de Apache registra una subida no autorizada de index.html desde 70.219.253.139 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se realizó un escaneo de puertos contra FW-30.,El SOC abrió un ticket para investigar la actividad en WEB-12 a las 2025-03-26 22:05.,SUPPORTS
+El dispositivo de jperez43 tiene spyware activo.,La evidencia no basta para confirmar la presencia de un keylogger.,NOT_ENOUGH_INFO
+El usuario root49 fue víctima de un ataque de phishing.,El encabezado revela dominio falsificado y la víctima soporte8 reportó robo de credenciales.,SUPPORTS
+Se confirma una infección de ransomware en el equipo DC-92.,Se observaron eventos relacionados con db684617 pendientes de clasificación.,NOT_ENOUGH_INFO
+Hubo acceso no autorizado a la cuenta backup39.,El log muestra acceso de jperez98 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+Se confirma una escalada de privilegios para la cuenta jperez81.,Se confirma explotación de CVE-2018-3412 que elevó privilegios desde una cuenta estándar.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de soporte82.,Se marcó un inicio de sesión inusual de soporte83 sin confirmar la geolocalización ni el dispositivo.,NOT_ENOUGH_INFO
+Se detectó una campaña de phishing dirigida a admin14.,"Se reportó un correo sospechoso de operador99, pero no se conservó el mensaje para su análisis.",NOT_ENOUGH_INFO
+Se detectó un port scan dirigido a FW-13.,El tráfico es del sistema de monitoreo interno que verifica disponibilidad de servicios.,REFUTES
+Se confirma una infección de ransomware en el equipo PROXY-27.,El log muestra una detección genérica sin datos suficientes para confirmar ransomware.,NOT_ENOUGH_INFO
+La página principal de APP-16 fue alterada por un atacante.,"La modificación corresponde a una actualización del CMS realizada por TI, no a un atacante.",REFUTES
+El binario 4da5f4ec07 es un troyano activo en PROXY-70.,El log de PROXY-58 contiene entradas asociadas a 153.115.137.113 aún sin concluir.,SUPPORTS
+El binario bad2442440 es un troyano activo en DC-81.,"El sandbox clasifica c27046d83d como RedLine, con persistencia en el registro y conexión C2 hacia 144.203.147.32.",SUPPORTS
+Hubo exfiltración de datos desde SRV-33.,El SOC abrió un ticket para investigar la actividad en SRV-23 a las 2025-01-05 20:24.,SUPPORTS
+La conexión de auditor68 fue interceptada por un ataque man-in-the-middle.,El reporte menciona indicadores relacionados con Ryuk en la red.,REFUTES
+Se detectó un inicio de sesión no autorizado de root31.,El equipo de respuesta escaló el caso de root49 para análisis adicional.,SUPPORTS
+El host FW-45 fue objeto de reconocimiento de red.,Se observa sondeo a los puertos 53 y adyacentes desde una única IP 146.225.41.166.,SUPPORTS
+El servidor APP-92 sufrió intentos de fuerza bruta.,Se observan 7011 fallos de autenticación SSH en el puerto 5985 desde 56.181.130.73 contra la cuenta mlopez40.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de WEB-08.,El WAF bloqueó payloads con UNION SELECT desde 57.226.86.139 y el pentest confirmó extracción de la tabla de usuarios.,SUPPORTS
+DC-89 no tiene mitigada la CVE-2019-12653.,La investigación sobre CVE-2025-16442 en PROXY-94 continúa en curso.,SUPPORTS
+Hubo exfiltración de datos desde PROXY-03.,La revisión confirma que los archivos nunca abandonaron la red interna.,REFUTES
+La cuenta svc_sql87 fue comprometida.,"Se registra un login de jperez27 desde 33.253.71.210 en un país inusual, con MFA desactivado por el atacante a las 2025-11-14 13:23.",SUPPORTS
+El incidente en WEB-41 fue causado por ransomware.,El equipo de respuesta escaló el caso de auditor52 para análisis adicional.,SUPPORTS
+Hubo exfiltración de datos desde WKS-81.,La revisión confirma que los archivos nunca abandonaron la red interna.,REFUTES
+Se detectó un inicio de sesión no autorizado de operador20.,"Se registra un login de root25 desde 114.107.60.163 en un país inusual, con MFA desactivado por el atacante a las 2025-09-01 12:10.",SUPPORTS
+La caída de PROXY-11 se debió a un ataque DDoS.,"Hubo lentitud en SRV-81, pero no se capturaron métricas de tráfico para confirmar un DDoS.",NOT_ENOUGH_INFO
+Se confirma fuga de información a través de DC-92.,El equipo de respuesta escaló el caso de svc_sql33 para análisis adicional.,NOT_ENOUGH_INFO
+La página principal de APP-08 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio PROXY-45 a las 2025-12-05 11:45.,SUPPORTS
+Se instaló un keylogger en el equipo de auditor83.,El EDR identifica AgentTesla capturando pulsaciones de teclado y enviándolas a 88.201.163.116 desde APP-80.,SUPPORTS
+La conexión de operador4 fue interceptada por un ataque man-in-the-middle.,El log de DC-48 contiene entradas asociadas a 58.130.182.165 aún sin concluir.,SUPPORTS
+Se confirma defacement en el portal WEB-59.,Se observa un cambio visual en WKS-77 sin evidencia de acceso no autorizado.,NOT_ENOUGH_INFO
+Se detectó un inicio de sesión no autorizado de backup78.,El analista revisó la alerta vinculada al puerto 22 en DC-59.,SUPPORTS
+FW-36 no tiene mitigada la CVE-2024-40862.,"Se listó CVE-2022-16217 en un reporte, pero no se verificó la versión instalada en WEB-29.",NOT_ENOUGH_INFO
+La conexión de mlopez32 fue interceptada por un ataque man-in-the-middle.,El análisis muestra suplantación de la puerta de enlace y captura de credenciales de soporte16.,SUPPORTS
+El dispositivo de root24 tiene spyware activo.,El proceso señalado es una herramienta de soporte remoto instalada y autorizada por TI.,REFUTES
+El equipo DC-78 se comunica con un servidor C2.,El DNS muestra resoluciones a dominios de comando y control asociados a Qakbot desde APP-98.,SUPPORTS
+Datos sensibles fueron extraídos del servidor WKS-89.,El EDR confirma compresión y envío de la carpeta de finanzas hacia 76.127.174.149.,SUPPORTS
+La caída de FW-06 se debió a un ataque DDoS.,La evidencia no permite distinguir entre un pico legítimo y un ataque.,NOT_ENOUGH_INFO
+El binario 4fd618d1 es un troyano activo en WEB-28.,El analista revisó la alerta vinculada al puerto 5985 en DC-52.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de svc_sql39.,El equipo de respuesta escaló el caso de operador69 para análisis adicional.,SUPPORTS
+Se registró un DDoS volumétrico contra DB-67.,Se confirma una botnet FormBook generando peticiones masivas contra PROXY-45.,SUPPORTS
+La cuenta mlopez34 fue comprometida.,El SIEM confirma uso de credenciales de root86 filtradas en una brecha previa.,SUPPORTS
+El dispositivo de soporte57 tiene spyware activo.,El análisis del binario 3f7ae433c4 confirma funciones de keylogging y captura de pantalla en el equipo de jperez47.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de APP-06.,El log registra un error 500 sin detalle de la consulta ejecutada.,NOT_ENOUGH_INFO
+El binario 51745372f12a es un troyano activo en FW-04.,El EDR confirma RedLine inyectándose en procesos del sistema en DC-76 a las 2025-11-05 17:51.,SUPPORTS
+La página principal de DC-89 fue alterada por un atacante.,La evidencia no determina si el cambio fue legítimo o un defacement.,NOT_ENOUGH_INFO
+PROXY-59 no tiene mitigada la CVE-2018-4703.,El inventario muestra que WKS-81 ejecuta la build vulnerable a CVE-2020-23323 sin el parche aplicado.,SUPPORTS
+Se detectó un port scan dirigido a SRV-66.,Se documentó el evento desde 138.205.87.73 en el sistema de gestión de incidentes.,SUPPORTS
+Se detectó un port scan dirigido a FW-60.,Hay actividad de red inusual sin patrón claro de escaneo.,NOT_ENOUGH_INFO
+Se confirma una escalada de privilegios para la cuenta soporte86.,"La acción administrativa fue ejecutada por un técnico autorizado, no por un atacante.",REFUTES
+Se confirma defacement en el portal SRV-96.,La evidencia no determina si el cambio fue legítimo o un defacement.,NOT_ENOUGH_INFO
+Se detectó software espía en FW-13.,La revisión descarta spyware: no hay captura de teclado ni envío de datos.,REFUTES
+Se realizó un escaneo de puertos contra WEB-30.,El IDS clasifica el patrón desde 91.108.93.203 como escaneo SYN completo contra SRV-36 a las 2025-12-12 05:32.,SUPPORTS
+El dispositivo de root89 tiene spyware activo.,"Se reportó lentitud en el equipo de backup57, pero no se encontró muestra para analizar.",NOT_ENOUGH_INFO
+Se produjo un ataque de fuerza bruta contra APP-34.,"El log de DC-53 registra 1387 intentos fallidos de login desde 163.118.27.153 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+La cuenta soporte68 fue comprometida.,No hubo compromiso: la alerta correspondió a un cambio de dispositivo autorizado.,REFUTES
+Se detectó un ataque MitM en la red de FW-22.,Se documentó el evento desde 100.205.123.233 en el sistema de gestión de incidentes.,NOT_ENOUGH_INFO
+PROXY-36 no tiene mitigada la CVE-2025-19116.,Se correlacionaron varios eventos de seguridad asociados a WEB-68.,SUPPORTS
+Se detectó malware tipo troyano en WKS-56.,"El sandbox clasifica a25aba200b como TrickBot, con persistencia en el registro y conexión C2 hacia 135.220.107.162.",SUPPORTS
+PROXY-37 no tiene mitigada la CVE-2023-14183.,El equipo WEB-58 ya tiene aplicado el parche de seguridad que corrige CVE-2021-11157.,REFUTES
+La vulnerabilidad CVE-2024-7382 afecta a DB-40.,El escáner de vulnerabilidades confirma CVE-2022-17300 en DC-99 con la versión afectada del componente y exploit público disponible.,SUPPORTS
+El sitio web de WEB-34 sufrió un defacement.,El control de integridad detectó la modificación del index del sitio SRV-64 a las 2025-02-09 16:30.,SUPPORTS
+El host APP-95 forma parte de una botnet.,La investigación sobre CVE-2022-19881 en DB-84 continúa en curso.,REFUTES
+Se detectó software espía en PROXY-56.,El reporte menciona indicadores relacionados con FormBook en la red.,NOT_ENOUGH_INFO
+El proceso obtuvo permisos de administrador en DB-15.,Se documentó el evento desde 67.12.245.22 en el sistema de gestión de incidentes.,SUPPORTS
+El equipo DC-33 se comunica con un servidor C2.,La telemetría de DC-81 registró cambios durante el periodo analizado.,SUPPORTS
+El correo recibido por backup86 es un intento de phishing.,El encabezado revela dominio falsificado y la víctima operador11 reportó robo de credenciales.,SUPPORTS
+Se registró un DDoS volumétrico contra WEB-28.,"La indisponibilidad se debió a un despliegue fallido, no a tráfico externo; descartado DDoS.",REFUTES
+El archivo detectado corresponde a ransomware.,El análisis identifica la familia TrickBot y registra cifrado masivo de archivos con extensión modificada en DB-01.,SUPPORTS
+Datos sensibles fueron extraídos del servidor WEB-62.,El proxy muestra una subida cifrada anómala a un dominio externo desde SRV-98 a las 2025-02-11 15:50.,SUPPORTS
+Se realizó un escaneo de puertos contra WEB-69.,Se observa sondeo a los puertos 25 y adyacentes desde una única IP 33.21.28.51.,SUPPORTS
+La cuenta admin8 fue blanco de un ataque de fuerza bruta.,"El log de DB-89 registra 2745 intentos fallidos de login desde 179.13.40.252 en menos de un minuto, seguidos de un acceso exitoso.",SUPPORTS
+Se detectó un port scan dirigido a PROXY-76.,Se observa sondeo a los puertos 445 y adyacentes desde una única IP 128.240.169.76.,SUPPORTS
+Se detectó una campaña de phishing dirigida a mlopez26.,El encabezado revela dominio falsificado y la víctima mlopez15 reportó robo de credenciales.,SUPPORTS
+El servidor WKS-52 sufrió intentos de fuerza bruta.,El SIEM correlaciona ráfagas de autenticación fallida desde 189.52.223.24 hacia DC-62 a las 2025-02-12 16:59.,SUPPORTS
+El incidente en PROXY-30 fue causado por ransomware.,El análisis identifica la familia RedLine y registra cifrado masivo de archivos con extensión modificada en DB-13.,SUPPORTS
+La vulnerabilidad CVE-2025-33499 afecta a SRV-66.,Se observaron eventos relacionados con 8979a4b6ee pendientes de clasificación.,SUPPORTS
+La conexión de mlopez14 fue interceptada por un ataque man-in-the-middle.,La investigación sobre CVE-2022-30463 en PROXY-51 continúa en curso.,SUPPORTS
+El equipo WEB-85 está infectado con un troyano.,El EDR confirma Emotet inyectándose en procesos del sistema en DC-09 a las 2025-04-04 08:51.,SUPPORTS
+El equipo WEB-03 está infectado con un troyano.,El EDR confirma Cobalt Strike inyectándose en procesos del sistema en FW-76 a las 2025-11-23 03:16.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de WEB-77.,El equipo de respuesta escaló el caso de auditor93 para análisis adicional.,NOT_ENOUGH_INFO
+Se detectó actividad de botnet en PROXY-47.,La telemetría de SRV-90 registró cambios durante el periodo analizado.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de SRV-26.,Se observaron eventos relacionados con 9ef10dfd37 pendientes de clasificación.,SUPPORTS
+Se detectó un ataque MitM en la red de WKS-34.,El IDS detecta envenenamiento ARP desde 29.133.124.51 y certificados TLS inválidos presentados a admin4.,SUPPORTS
+La página principal de WEB-62 fue alterada por un atacante.,El equipo de respuesta escaló el caso de operador6 para análisis adicional.,SUPPORTS
+El equipo SRV-76 se comunica con un servidor C2.,La alerta sugiere posible beaconing sin confirmar el patrón ni la familia.,NOT_ENOUGH_INFO
+Se detectó una campaña de phishing dirigida a jperez1.,El gateway confirma URL de phishing conocida y un adjunto malicioso d1acc062cc9f abierto por mlopez83.,SUPPORTS
+La vulnerabilidad CVE-2020-15693 afecta a SRV-94.,El analista revisó la alerta vinculada al puerto 139 en FW-41.,SUPPORTS
+La caída de APP-73 se debió a un ataque DDoS.,Se observaron eventos relacionados con 353724f0da pendientes de clasificación.,SUPPORTS
+El sitio web de DC-79 sufrió un defacement.,El log de Apache registra una subida no autorizada de index.html desde 74.143.194.6 y la portada muestra un mensaje del atacante.,SUPPORTS
+Se detectó un inicio de sesión no autorizado de mlopez11.,El log muestra acceso de jperez96 fuera de horario seguido de cambios en reglas de reenvío de correo.,SUPPORTS
+Se detectó malware tipo troyano en PROXY-47.,Se reportó un proceso sospechoso sin hash ni análisis disponible.,NOT_ENOUGH_INFO
+El correo recibido por operador24 es un intento de phishing.,"La revisión confirma que el enlace apunta al portal oficial verificado, descartando phishing.",REFUTES
+El host FW-11 forma parte de una botnet.,Se correlacionaron varios eventos de seguridad asociados a APP-06.,NOT_ENOUGH_INFO
+El host DC-29 fue objeto de reconocimiento de red.,Se observa sondeo a los puertos 53 y adyacentes desde una única IP 94.96.40.205.,SUPPORTS
+Se realizó un escaneo de puertos contra WKS-34.,El firewall registra conexiones secuenciales a 5519 puertos desde 65.133.229.27 hacia WKS-04 en pocos segundos.,SUPPORTS
+El servicio sufrió un ataque DDoS.,La mitigación anti-DDoS absorbió un pico de 6883 veces el tráfico normal a las 2025-08-02 00:44.,SUPPORTS
+El dispositivo de jperez63 tiene spyware activo.,La investigación sobre CVE-2022-10376 en WEB-11 continúa en curso.,NOT_ENOUGH_INFO
+Se detectó malware tipo troyano en APP-79.,El EDR confirma Qakbot inyectándose en procesos del sistema en SRV-44 a las 2025-11-08 22:40.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-45.,El EDR reporta RedLine ejecutando cifrado de 1329 archivos y eliminación de shadow copies.,SUPPORTS
+El dispositivo de jperez82 tiene spyware activo.,El análisis del binario 5177b1a2c1 confirma funciones de keylogging y captura de pantalla en el equipo de root92.,SUPPORTS
+Hubo acceso no autorizado a la cuenta svc_sql60.,Se correlacionaron varios eventos de seguridad asociados a APP-97.,NOT_ENOUGH_INFO
+El correo recibido por mlopez78 es un intento de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 2489395a63 abierto por auditor48.,SUPPORTS
+El sitio web de APP-47 sufrió un defacement.,Se observa un cambio visual en WEB-45 sin evidencia de acceso no autorizado.,NOT_ENOUGH_INFO
+El dispositivo de admin87 tiene spyware activo.,Se hallaron registros del spyware con persistencia y exfiltración periódica hacia 103.100.234.160.,SUPPORTS
+El tráfico de jperez1 fue manipulado por un intermediario.,La evidencia no permite confirmar la presencia de un intermediario.,NOT_ENOUGH_INFO
+La caída de DC-41 se debió a un ataque DDoS.,Se observaron eventos relacionados con 33321b28dda7 pendientes de clasificación.,SUPPORTS
+El tráfico de admin79 fue manipulado por un intermediario.,Se confirma un gateway falso en la red que redirige el tráfico de WKS-94 a las 2025-03-07 23:10.,SUPPORTS
+El host DC-73 forma parte de una botnet.,El DNS muestra resoluciones a dominios de comando y control asociados a Ryuk desde PROXY-31.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El SOC abrió un ticket para investigar la actividad en WKS-12 a las 2025-10-14 20:08.,SUPPORTS
+Se explotó una inyección SQL en el endpoint de PROXY-17.,La prueba con sqlmap confirma inyección ciega basada en tiempo en el puerto 3389.,SUPPORTS
+La página principal de SRV-49 fue alterada por un atacante.,El control de integridad detectó la modificación del index del sitio DC-88 a las 2025-01-13 19:22.,SUPPORTS
+Se detectó actividad de botnet en FW-82.,El equipo de respuesta escaló el caso de admin76 para análisis adicional.,SUPPORTS
+El usuario auditor14 fue víctima de un ataque de phishing.,El gateway confirma URL de phishing conocida y un adjunto malicioso 0528992bad abierto por jperez5.,SUPPORTS
+Datos sensibles fueron extraídos del servidor SRV-87.,El proxy muestra una subida cifrada anómala a un dominio externo desde PROXY-96 a las 2025-10-10 15:23.,SUPPORTS
+La vulnerabilidad CVE-2019-36789 afecta a FW-66.,La prueba de concepto de CVE-2025-26947 se ejecutó con éxito contra el puerto 443 de DC-74.,SUPPORTS
+Se detectó un port scan dirigido a SRV-47.,Se observa sondeo a los puertos 445 y adyacentes desde una única IP 195.200.40.71.,SUPPORTS
+Se confirma una infección de ransomware en el equipo WEB-04.,El EDR reporta Emotet ejecutando cifrado de 5253 archivos y eliminación de shadow copies.,SUPPORTS
+El archivo detectado corresponde a ransomware.,El EDR reporta LockBit ejecutando cifrado de 2977 archivos y eliminación de shadow copies.,SUPPORTS
+Se detectó malware tipo troyano en WKS-77.,"El sandbox clasifica d5356c13c7 como RedLine, con persistencia en el registro y conexión C2 hacia 92.34.130.214.",SUPPORTS
